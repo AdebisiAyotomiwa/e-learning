@@ -3,189 +3,113 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>E-Learning Platform</title>
+    <meta name="description" content="Skillbridge — Online design and development courses taught by industry experts. Learn at your own pace." />
+    <title>Skillbridge | Online Design &amp; Development Courses</title>
 
-    <!-- Google Fonts -->
+    <!-- Preconnect for external fonts/icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800;900&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
 
-    <!-- Bootstrap 5 -->
+    <!-- Google Fonts — display=swap defers until fonts load -->
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap 5 (local) -->
     <link rel="stylesheet" href="/assets/css/bs/css/bootstrap.min.css" />
 
-    <!-- Bootstrap Icons -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
-      rel="stylesheet"
-    />
+    <!-- Bootstrap Icons (CDN) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
 
     <!-- Font Awesome -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
 
-    <!-- css -->
-    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <!-- Site styles -->
+    <link rel="stylesheet" href="/assets/css/styles.css" />
   </head>
+
   <body>
     <!-- ===== HEADER ===== -->
-    <header class="sticky-top bg-white overflow-y-hidden">
-      <!-- ===================== ANNOUNCEMENT BAR ===================== -->
-      <div
-        class="bg-primary text-white text-center py-2 rounded-2 mx-3 mt-3 announce-bar"
-      >
-        <a href="#" class="text-white text-decoration-none small fw-500">
+    <header class="site-header">
+      <!-- ANNOUNCEMENT BAR — scrolls with page -->
+      <div id="announceBar" class="bg-primary text-white text-center py-2 rounded-2 mx-3 mt-3 announce-bar">
+        <a href="#pricing" class="text-white text-decoration-none small fw-500">
           Free Courses 🌟 Sale Ends Soon, Get It Now &nbsp;→
         </a>
       </div>
 
-      <!-- ===================== HEADER ===================== -->
-      <div class="bg-white border-bottom shadow-sm px-3 px-lg-4 py-3">
-        <div
-          class="d-flex align-items-center justify-content-between gap-3 container-xl px-0"
-        >
+      <!-- MAIN NAV — becomes sticky after promo scrolls away -->
+      <div class="nav-bar bg-white border-bottom px-3 px-lg-4 py-3">
+        <div class="d-flex align-items-center justify-content-between gap-3 container-xl px-0">
           <!-- LOGO -->
-          <a
-            href="/index.html"
-            class="d-flex align-items-center justify-content-center bg-primary text-white fw-bold fs-4 rounded-2 text-decoration-none flex-shrink-0"
-            style="width: 44px; height: 44px"
-            aria-label="Skillbridge home"
-          >
-            <img
-              src="/assets/images/icons/Skillbridge_logo.png"
-              alt="skillbridge-logo"
-              style="width: 100%"
-            />
+          <a href="/index.html" class="d-flex align-items-center justify-content-center bg-primary text-white fw-bold fs-4 rounded-2 text-decoration-none flex-shrink-0"
+            style="width:44px;height:44px" aria-label="Skillbridge home">
+            <img src="/assets/images/icons/Skillbridge_logo.png" alt="Skillbridge" style="width:100%" width="44" height="44" />
           </a>
 
-          <!-- DESKTOP NAV LINKS -->
-          <nav
-            class="d-none d-md-flex gap-4 align-items-center flex-grow-1"
-            aria-label="Main navigation"
-          >
-            <a href="/index.html" class="text-dark text-decoration-none small"
-              >Home</a
-            >
-            <a href="#" class="text-dark text-decoration-none small">Courses</a>
-            <a href="#" class="text-dark text-decoration-none small"
-              >About Us</a
-            >
-            <a href="#" class="text-dark text-decoration-none small">Pricing</a>
-            <a href="#" class="text-dark text-decoration-none small">Contact</a>
+          <!-- DESKTOP NAV -->
+          <nav class="d-none d-md-flex gap-4 align-items-center flex-grow-1" aria-label="Main navigation">
+            <a href="/index.html" class="text-dark text-decoration-none small fw-medium">Home</a>
+            <a href="#courses"    class="text-dark text-decoration-none small fw-medium">Courses</a>
+            <a href="#"           class="text-dark text-decoration-none small fw-medium">About Us</a>
+            <a href="#pricing"    class="text-dark text-decoration-none small fw-medium">Pricing</a>
+            <a href="#faq"        class="text-dark text-decoration-none small fw-medium">Contact</a>
           </nav>
 
           <!-- RIGHT SIDE -->
           <div class="d-flex align-items-center gap-2">
-            <a
-              href="/assets/pages/signup.html"
-              class="d-sm-inline text-dark text-decoration-none small fw-medium px-2"
-            >
-              Sign Up
-            </a>
-            <a
-              href="/assets/pages/login.html"
-              class="btn btn-sm fw-semibold text-white px-3 py-2"
-              style="background-color: var(--bs-primary)"
-            >
-              Login
-            </a>
-            <button
-              class="btn btn-link text-dark d-md-none p-1 fs-4 lh-1"
-              aria-label="Open menu"
-              data-bs-toggle="collapse"
-              data-bs-target="#mobileNav"
-              aria-controls="mobileNav"
-              aria-expanded="false"
-            >
+            <a href="/assets/pages/signup.html" data-nav="signup"
+              class="d-sm-inline text-dark text-decoration-none small fw-medium px-2">Sign Up</a>
+            <a href="/assets/pages/login.html" data-nav="login"
+              class="btn btn-sm btn-nav-login fw-semibold">Login</a>
+            <button class="btn btn-link text-dark d-md-none p-1 fs-4 lh-1"
+              aria-label="Open menu" data-bs-toggle="collapse"
+              data-bs-target="#mobileNav" aria-controls="mobileNav" aria-expanded="false">
               <i class="bi bi-list"></i>
             </button>
           </div>
         </div>
 
-        <!-- MOBILE NAV COLLAPSE -->
+        <!-- MOBILE NAV -->
         <div class="collapse d-md-none" id="mobileNav">
-          <nav
-            class="d-flex flex-column gap-1 pt-3 pb-2 border-top mt-3"
-            aria-label="Mobile navigation"
-          >
-            <a
-              href="/index.html"
-              class="text-dark text-decoration-none py-2 px-1 rounded-2"
-              >Home</a
-            >
-            <a
-              href="#"
-              class="text-dark text-decoration-none py-2 px-1 rounded-2"
-              >Courses</a
-            >
-            <a
-              href="#"
-              class="text-dark text-decoration-none py-2 px-1 rounded-2"
-              >About Us</a
-            >
-            <a
-              href="#"
-              class="text-dark text-decoration-none py-2 px-1 rounded-2"
-              >Pricing</a
-            >
-            <a
-              href="#"
-              class="text-dark text-decoration-none py-2 px-1 rounded-2"
-              >Contact</a
-            >
+          <nav class="d-flex flex-column gap-1 pt-3 pb-2 border-top mt-3" aria-label="Mobile navigation">
+            <a href="/index.html" class="text-dark text-decoration-none py-2 px-1 rounded-2 fw-medium">Home</a>
+            <a href="#courses"    class="text-dark text-decoration-none py-2 px-1 rounded-2 fw-medium">Courses</a>
+            <a href="#"           class="text-dark text-decoration-none py-2 px-1 rounded-2 fw-medium">About Us</a>
+            <a href="#pricing"    class="text-dark text-decoration-none py-2 px-1 rounded-2 fw-medium">Pricing</a>
+            <a href="#faq"        class="text-dark text-decoration-none py-2 px-1 rounded-2 fw-medium">Contact</a>
           </nav>
         </div>
       </div>
     </header>
 
-    <!-- MAIN -->
-    <main class="container">
-      <!-- ===== HERO ===== -->
-      <section class="bg-light w-100 pt-5 pb-4 text-center">
-        <div class="container-fluid">
-          <div class="d-flex flex-column align-items-center gap-3">
+    <!-- ===== MAIN ===== -->
+    <main>
+      <!-- ── HERO ────────────────────────────────────────────── -->
+      <section class="hero-section w-100 text-center" id="home">
+        <div class="page-wrapper">
+          <div class="d-flex flex-column align-items-center gap-3" data-reveal data-reveal-delay="0">
             <!-- Eyebrow -->
-            <div
-              class="d-inline-flex align-items-center gap-2 bg-white text-nowrap border-none rounded-3 p-2"
-            >
-              <img
-                src="/assets/images/icons/spark_Icon.png"
-                alt="Spark"
-                style="height: 3rem; width: auto"
-              />
-              <span class="fw-semibold small text-dark"
-                ><span style="color: var(--bs-primary); font-weight: 700"
-                  >Unlock</span
-                >
-                Your Creative Potential</span
-              >
+            <div class="hero-eyebrow">
+              <img src="/assets/images/icons/spark_Icon.png" alt="" aria-hidden="true"
+                style="height:2.25rem;width:auto" width="36" height="36" />
+              <span><span style="color:var(--primary);font-weight:700">Unlock</span> Your Creative Potential</span>
             </div>
+
             <!-- Heading -->
-            <h1
-              class="fw-800 lh-sm text-dark mb-0"
-              style="
-                font-size: clamp(1.5rem, 2vw, 2.75rem);
-                max-width: 640px;
-                font-weight: 800;
-              "
-            >
+            <h1 class="fw-800 lh-sm text-dark mb-0"
+              style="font-size:clamp(1.75rem,4vw,3rem);max-width:680px;font-weight:800">
               with Online Design and Development Courses.
             </h1>
-            <p class="text-secondary small mb-2">
-              Learn from industry experts and Release Your Skills.
+            <p class="text-muted mb-2" style="font-size:0.95rem;max-width:480px">
+              Learn from industry experts and release your skills at your own pace, anywhere.
             </p>
-            <!-- Actions -->
+
+            <!-- CTAs -->
             <div class="d-flex gap-3 flex-wrap justify-content-center mt-2">
-              <button class="btn bg-primary text-white fw-semibold px-4">
+              <button class="btn btn-primary px-4 py-2" data-cta="explore">
                 Explore Courses
               </button>
-              <button
-                class="btn bg-white shadow-sm border border-secondary-subtle text-dark fw-semibold px-4"
-              >
+              <button class="btn btn-outline-secondary px-4 py-2" data-cta="pricing">
                 View Pricing
               </button>
             </div>
@@ -193,227 +117,165 @@
         </div>
       </section>
 
-      <!-- ===== LOGOS ===== -->
-      <section class="w-100 py-2 px-3 px-md-5 overflow-hidden">
-        <div class="logos-strip">
-          <div class="logo-item">
-            <img src="assets/images/icons/zapier.png" alt="Zapier" />
-          </div>
-          <div class="logo-item">
-            <img src="assets/images/icons/Card.png" alt="Spotify" />
-          </div>
-          <div class="logo-item">
-            <img src="assets/images/icons/zoom icon.png" alt="Zoom" />
-          </div>
-          <div class="logo-item">
-            <img src="assets/images/icons/Amazon.png" alt="Amazon" />
-          </div>
-          <div class="logo-item">
-            <img src="assets/images/icons/Adobe.png" alt="Adobe" />
-          </div>
-          <div class="logo-item">
-            <img src="assets/images/icons/notion.png" alt="Notion" />
-          </div>
-          <div class="logo-item">
-            <img src="assets/images/icons/netflix.png" alt="Netflix" />
-          </div>
-          <div class="logo-item">
-            <img src="assets/images/icons/zapier.png" alt="Zapier" />
-          </div>
-          <div class="logo-item">
-            <img src="assets/images/icons/Card.png" alt="Spotify" />
-          </div>
-          <div class="logo-item">
-            <img src="assets/images/icons/zoom icon.png" alt="Zoom" />
-          </div>
-          <div class="logo-item">
-            <img src="assets/images/icons/Amazon.png" alt="Amazon" />
-          </div>
-          <div class="logo-item">
-            <img src="assets/images/icons/Adobe.png" alt="Adobe" />
-          </div>
-          <div class="logo-item">
-            <img src="assets/images/icons/notion.png" alt="Notion" />
-          </div>
-          <div class="logo-item">
-            <img src="assets/images/icons/netflix.png" alt="Netflix" />
+      <!-- ── LOGOS MARQUEE ───────────────────────────────────── -->
+      <section class="w-100 py-3" aria-label="Trusted by">
+        <div class="page-wrapper">
+          <div class="marquee-wrapper">
+            <!-- JS (main.js) appends a clone of this track alongside it for a seamless loop -->
+            <div class="marquee-track">
+            <div class="logo-item">
+              <img src="/assets/images/webp/zapier.webp" alt="Zapier" width="90" height="36" loading="lazy" />
+            </div>
+            <div class="logo-item">
+              <img src="/assets/images/webp/Card.webp" alt="Spotify" width="90" height="36" loading="lazy" />
+            </div>
+            <div class="logo-item">
+              <img src="/assets/images/webp/zoom icon.webp" alt="Zoom" width="90" height="36" loading="lazy" />
+            </div>
+            <div class="logo-item">
+              <img src="/assets/images/webp/Amazon.webp" alt="Amazon" width="90" height="36" loading="lazy" />
+            </div>
+            <div class="logo-item">
+              <img src="/assets/images/webp/Adobe.webp" alt="Adobe" width="90" height="36" loading="lazy" />
+            </div>
+            <div class="logo-item">
+              <img src="/assets/images/webp/notion.webp" alt="Notion" width="90" height="36" loading="lazy" />
+            </div>
+            <div class="logo-item">
+              <img src="/assets/images/webp/netflix.webp" alt="Netflix" width="90" height="36" loading="lazy" />
+            </div>
+          </div><!-- /.marquee-track -->
+        </div><!-- /.marquee-wrapper -->
+        </div><!-- /.page-wrapper -->
+      </section>
+
+      <!-- ── VIDEO ───────────────────────────────────────────── -->
+      <section class="w-100 py-3" data-reveal>
+        <div class="page-wrapper">
+          <div class="video-thumbnail" role="button" tabindex="0" aria-label="Play course preview video"
+            onclick="window.showToast('Video player requires a backend integration. Coming soon!','info')">
+            <picture>
+              <source srcset="/assets/images/webp/video.webp" type="image/webp" />
+              <img src="/assets/images/image/video.png" alt="Course preview video thumbnail"
+                class="w-100 rounded-4" loading="lazy" width="1200" height="600" />
+            </picture>
+            <div class="video-play-btn" aria-hidden="true">
+              <i class="bi bi-play-fill"></i>
+            </div>
           </div>
         </div>
       </section>
 
-      <!-- ===== VIDEO ===== -->
-      <section class="w-100 py-3">
-        <div class="container-fluid">
-          <img
-            src="assets/images/image/video.png"
-            alt="Video thumbnail"
-            class="rounded-4 w-100"
-          />
-        </div>
-      </section>
-
-      <!-- ===== BENEFITS ===== -->
-      <section class="py-5">
-        <div class="container-fluid">
-          <div
-            class="d-flex flex-column flex-md-row justify-content-between align-items-start flex-wrap gap-3 mb-4"
-          >
+      <!-- ── BENEFITS ─────────────────────────────────────────── -->
+      <section class="py-5" id="benefits">
+        <div class="page-wrapper">
+          <div class="d-flex flex-column flex-md-row justify-content-between align-items-start flex-wrap gap-3 mb-4" data-reveal>
             <div>
-              <h2 class="fw-bold">Benefits</h2>
-
-              <p class="text-secondary mb-0" style="max-width: 650px">
-                Lorem ipsum dolor sit amet consectetur. Tempus tincidunt etiam
-                eget elit id imperdiet et.
+              <h2 class="section-title">Benefits</h2>
+              <p class="section-subtitle">
+                Learn on your schedule, from the best — our platform is built to help you grow.
               </p>
             </div>
-
-            <a
-              href="#"
-              class="btn btn-outline-secondary btn-sm align-self-md-end"
-            >
-              View All
-            </a>
+            <a href="#courses" class="btn btn-outline-secondary btn-sm align-self-md-end">View All</a>
           </div>
 
           <div class="row g-3">
-            <!-- Card 1 -->
-            <div class="col-12 col-md-6 col-lg-4">
+            <div class="col-12 col-md-6 col-lg-4" data-reveal data-reveal-delay="0">
               <div class="card h-100 border-0 shadow-sm rounded-4">
                 <div class="card-body d-flex flex-column p-4">
-                  <div class="display-4 fw-bold text-end mb-4">01</div>
+                  <div class="benefit-number">01</div>
                   <div class="mb-4">
-                    <h3 class="h4 fw-semibold mb-3">
-                      Flexible Learning Schedule
-                    </h3>
-                    <p class="text-secondary mb-0">
-                      Fit your coursework around your existing commitments and
-                      obligations.
-                    </p>
+                    <h3 class="h5 fw-semibold mb-2">Flexible Learning Schedule</h3>
+                    <p class="text-muted small mb-0">Fit your coursework around your existing commitments and obligations.</p>
                   </div>
                   <div class="mt-auto text-end">
-                    <a href="#" class="btn btn-light border rounded-3">
-                      <i class="bi bi-arrow-up-right text-warning"></i>
+                    <a href="#courses" class="btn btn-light border rounded-3" aria-label="Explore flexible courses">
+                      <i class="bi bi-arrow-up-right" style="color:var(--primary)"></i>
                     </a>
                   </div>
                 </div>
               </div>
             </div>
-            <!-- card 2 -->
-            <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="col-12 col-md-6 col-lg-4" data-reveal data-reveal-delay="100">
               <div class="card h-100 border-0 shadow-sm rounded-4">
                 <div class="card-body d-flex flex-column p-4">
-                  <div class="display-4 fw-bold text-end mb-4">02</div>
-
+                  <div class="benefit-number">02</div>
                   <div class="mb-4">
-                    <h3 class="h4 fw-semibold mb-3">Expert Instructors</h3>
-
-                    <p class="text-secondary mb-0">
-                      Learn from industry people who are experts and have real
-                      experience in design and development.
-                    </p>
+                    <h3 class="h5 fw-semibold mb-2">Expert Instructors</h3>
+                    <p class="text-muted small mb-0">Learn from industry people who have real experience in design and development.</p>
                   </div>
-
                   <div class="mt-auto text-end">
-                    <a href="#" class="btn btn-light border rounded-3">
-                      <i class="bi bi-arrow-up-right text-warning"></i>
+                    <a href="#courses" class="btn btn-light border rounded-3" aria-label="Meet our instructors">
+                      <i class="bi bi-arrow-up-right" style="color:var(--primary)"></i>
                     </a>
                   </div>
                 </div>
               </div>
             </div>
-            <!-- card 3 -->
-            <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="col-12 col-md-6 col-lg-4" data-reveal data-reveal-delay="200">
               <div class="card h-100 border-0 shadow-sm rounded-4">
                 <div class="card-body d-flex flex-column p-4">
-                  <div class="display-4 fw-bold text-end mb-4">02</div>
-
+                  <div class="benefit-number">03</div>
                   <div class="mb-4">
-                    <h3 class="h4 fw-semibold mb-3">
-                      Diverse Course Offerings
-                    </h3>
-
-                    <p class="text-secondary mb-0">
-                      Explore a wide range of design and development courses
-                      covering various topics.
-                    </p>
+                    <h3 class="h5 fw-semibold mb-2">Diverse Course Offerings</h3>
+                    <p class="text-muted small mb-0">Explore a wide range of design and development courses covering various topics.</p>
                   </div>
-
                   <div class="mt-auto text-end">
-                    <a href="#" class="btn btn-light border rounded-3">
-                      <i class="bi bi-arrow-up-right text-warning"></i>
+                    <a href="#courses" class="btn btn-light border rounded-3" aria-label="Browse all courses">
+                      <i class="bi bi-arrow-up-right" style="color:var(--primary)"></i>
                     </a>
                   </div>
                 </div>
               </div>
             </div>
-            <!-- card 4 -->
-            <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="col-12 col-md-6 col-lg-4" data-reveal data-reveal-delay="0">
               <div class="card h-100 border-0 shadow-sm rounded-4">
                 <div class="card-body d-flex flex-column p-4">
-                  <div class="display-4 fw-bold text-end mb-4">04</div>
-
+                  <div class="benefit-number">04</div>
                   <div class="mb-4">
-                    <h3 class="h4 fw-semibold mb-3">Updated Curriculum</h3>
-
-                    <p class="text-secondary mb-0">
-                      Access courses with up to date content reflecting the
-                      latest tools and industry practices.
-                    </p>
+                    <h3 class="h5 fw-semibold mb-2">Updated Curriculum</h3>
+                    <p class="text-muted small mb-0">Access courses with up-to-date content reflecting the latest tools and industry practices.</p>
                   </div>
-
                   <div class="mt-auto text-end">
-                    <a href="#" class="btn btn-light border rounded-3">
-                      <i class="bi bi-arrow-up-right text-warning"></i>
+                    <a href="#courses" class="btn btn-light border rounded-3" aria-label="See updated curriculum">
+                      <i class="bi bi-arrow-up-right" style="color:var(--primary)"></i>
                     </a>
                   </div>
                 </div>
               </div>
             </div>
-            <!-- card 5 -->
-            <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="col-12 col-md-6 col-lg-4" data-reveal data-reveal-delay="100">
               <div class="card h-100 border-0 shadow-sm rounded-4">
                 <div class="card-body d-flex flex-column p-4">
-                  <div class="display-4 fw-bold text-end mb-4">05</div>
-
+                  <div class="benefit-number">05</div>
                   <div class="mb-4">
-                    <h3 class="h4 fw-semibold mb-3">
-                      Practical Projects and Assignments
-                    </h3>
-
-                    <p class="text-secondary mb-0">
-                      Sharpen your problem-solving skills with a mix of
-                      practical scenarios.
-                    </p>
+                    <h3 class="h5 fw-semibold mb-2">Practical Projects</h3>
+                    <p class="text-muted small mb-0">Sharpen your problem-solving skills with a mix of real-world practical scenarios.</p>
                   </div>
-
                   <div class="mt-auto text-end">
-                    <a href="#" class="btn btn-light border rounded-3">
-                      <i class="bi bi-arrow-up-right text-warning"></i>
+                    <a href="#courses" class="btn btn-light border rounded-3" aria-label="View practical projects">
+                      <i class="bi bi-arrow-up-right" style="color:var(--primary)"></i>
                     </a>
                   </div>
                 </div>
               </div>
             </div>
-            <!-- card 6 -->
-            <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="col-12 col-md-6 col-lg-4" data-reveal data-reveal-delay="200">
               <div class="card h-100 border-0 shadow-sm rounded-4">
                 <div class="card-body d-flex flex-column p-4">
-                  <div class="display-4 fw-bold text-end mb-4">06</div>
-
+                  <div class="benefit-number">06</div>
                   <div class="mb-4">
-                    <h3 class="h4 fw-semibold mb-3">
-                      Interactive Learning Environment
-                    </h3>
-
-                    <p class="text-secondary mb-0">
-                      Collaborate with fellow learners, exchange ideas and
-                      feedback to enhance your professionality.
-                    </p>
+                    <h3 class="h5 fw-semibold mb-2">Interactive Learning</h3>
+                    <p class="text-muted small mb-0">Collaborate with fellow learners, exchange ideas and feedback to enhance your skills.</p>
                   </div>
-
                   <div class="mt-auto text-end">
-                    <a href="#" class="btn btn-light border rounded-3">
-                      <i class="bi bi-arrow-up-right text-warning"></i>
+                    <a href="#courses" class="btn btn-light border rounded-3" aria-label="Explore community learning">
+                      <i class="bi bi-arrow-up-right" style="color:var(--primary)"></i>
                     </a>
                   </div>
                 </div>
@@ -423,338 +285,201 @@
         </div>
       </section>
 
-      <!-- ===== COURSES ===== -->
-      <section class="w-100 py-4">
-        <div class="container-fluid">
-          <div
-            class="d-flex flex-column flex-md-row justify-content-between align-items-start flex-wrap gap-3 mb-4"
-          >
+      <!-- ── COURSES ──────────────────────────────────────────── -->
+      <section class="w-100 py-5" id="courses">
+        <div class="page-wrapper">
+          <div class="d-flex flex-column flex-md-row justify-content-between align-items-start flex-wrap gap-3 mb-4" data-reveal>
             <div>
-              <h2
-                class="fw-bold text-dark mb-1"
-                style="font-size: clamp(1.5rem, 3vw, 2rem)"
-              >
-                Our Courses
-              </h2>
-              <p
-                class="text-secondary small mb-0"
-                style="line-height: 1.6; max-width: 650px"
-              >
-                Lorem ipsum dolor sit amet consectetur. Tempus tincidunt
-                venenatis sit sit faucibus dui. Cras su dignissim lorem nibh
-                sit, nam eget habitasse in orci fringilla feugiat senectus it.
+              <h2 class="section-title">Our Courses</h2>
+              <p class="section-subtitle">
+                Structured, hands-on programmes taught by practitioners — not theorists.
               </p>
             </div>
-            <a
-              href="#"
-              class="btn btn-outline-secondary btn-sm align-self-md-end"
-              >View All</a
-            >
+            <a href="#" class="btn btn-outline-secondary btn-sm align-self-md-end">View All</a>
           </div>
+
           <div class="row g-3">
-            <!-- course 1 -->
-            <div class="col-12 col-md-6">
+            <!-- Course 1 -->
+            <div class="col-12 col-md-6" data-reveal data-reveal-delay="0">
               <div class="card h-100 border-0 shadow-sm rounded-4">
                 <div class="p-4 pb-0">
-                  <img
-                    src="assets/images/image/john_smith_img.png"
-                    alt="Web Design Fundamentals"
-                    class="img-fluid rounded-3 border"
-                  />
+                  <picture>
+                    <source srcset="/assets/images/webp/john_smith_img.webp" type="image/webp" />
+                    <img src="/assets/images/image/john_smith_img.png" alt="Web Design Fundamentals instructor John Smith"
+                      class="img-fluid rounded-3 border" loading="lazy" />
+                  </picture>
                 </div>
-
                 <div class="card-body d-flex flex-column p-4">
-                  <!-- Meta -->
-                  <div
-                    class="d-flex flex-column flex-lg-row justify-content-between align-items-start gap-3 mb-4"
-                  >
+                  <div class="d-flex flex-column flex-lg-row justify-content-between align-items-start gap-3 mb-3">
                     <div class="d-flex gap-2">
-                      <span
-                        class="badge bg-white text-secondary border fw-normal px-2 py-2"
-                      >
-                        4 Weeks
-                      </span>
-
-                      <span
-                        class="badge bg-white text-secondary border fw-normal px-2 py-2"
-                      >
-                        Beginner
-                      </span>
+                      <span class="badge bg-white text-secondary border fw-normal px-2 py-2">4 Weeks</span>
+                      <span class="badge bg-white text-secondary border fw-normal px-2 py-2">Beginner</span>
                     </div>
-
-                    <span class="fw-semibold align-self-lg-end">
-                      By John Smith
-                    </span>
+                    <span class="fw-semibold small align-self-lg-end text-muted">By John Smith</span>
                   </div>
-                  <h2 class="h6 fw-bold mb-3">Web Design Fundamentals</h2>
-                  <p class="text-secondary small mb-4">
-                    Learn the fundamentals of web design, including HTML, CSS,
-                    and responsive design principles. Develop the skills to
-                    create visually appealing and user-friendly websites.
+                  <h3 class="h6 fw-bold mb-2">Web Design Fundamentals</h3>
+                  <p class="text-muted small mb-4">
+                    Learn the fundamentals of web design, including HTML, CSS, and responsive design principles.
+                    Develop the skills to create visually appealing, user-friendly websites.
                   </p>
                   <div class="mt-auto">
-                    <a
-                      href="#"
-                      class="btn btn-light border w-100 py-2 fw-semibold"
-                    >
-                      Get it Now
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- course 2 -->
-            <div class="col-12 col-md-6">
-              <div class="card h-100 border-0 shadow-sm rounded-4">
-                <div class="p-4 pb-0">
-                  <img
-                    src="assets/images/image/Emily_J_img.png"
-                    alt="Web Design Fundamentals"
-                    class="img-fluid rounded-3 border"
-                  />
-                </div>
-
-                <div class="card-body d-flex flex-column p-4">
-                  <!-- Meta -->
-                  <div
-                    class="d-flex flex-column flex-lg-row justify-content-between align-items-start gap-3 mb-4"
-                  >
-                    <div class="d-flex gap-2">
-                      <span
-                        class="badge bg-white text-secondary border fw-normal px-2 py-2"
-                      >
-                        4 Weeks
-                      </span>
-
-                      <span
-                        class="badge bg-white text-secondary border fw-normal px-2 py-2"
-                      >
-                        Intermediate
-                      </span>
-                    </div>
-
-                    <span class="fw-semibold align-self-lg-end text-nowrap">
-                      By Emily Johnson
-                    </span>
-                  </div>
-                  <h2 class="h6 fw-bold mb-3">UI/UX Design</h2>
-                  <p class="text-secondary small mb-4">
-                    Master the art of creating intuitive user interfaces (UIs)
-                    and enhancing user experiences (UXs). Learn design
-                    principles, prototyping, and usability testing techniques.
-                  </p>
-                  <div class="mt-auto">
-                    <a
-                      href="#"
-                      class="btn btn-light border w-100 py-2 fw-semibold"
-                    >
-                      Get it Now
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- course 3 -->
-            <div class="col-12 col-md-6">
-              <div class="card h-100 border-0 shadow-sm rounded-4">
-                <div class="p-4 pb-0">
-                  <img
-                    src="assets/images/image/David_B_img.png"
-                    alt="Web Design Fundamentals"
-                    class="img-fluid rounded-3 border"
-                  />
-                </div>
-
-                <div class="card-body d-flex flex-column p-4">
-                  <!-- Meta -->
-                  <div
-                    class="d-flex flex-column flex-lg-row justify-content-between align-items-start gap-3 mb-4"
-                  >
-                    <div class="d-flex gap-2">
-                      <span
-                        class="badge bg-white text-secondary border fw-normal px-2 py-2"
-                      >
-                        6 Weeks
-                      </span>
-
-                      <span
-                        class="badge bg-white text-secondary border fw-normal px-2 py-2"
-                      >
-                        Intermediate
-                      </span>
-                    </div>
-
-                    <span class="fw-semibold align-self-lg-end text-nowrap">
-                      By David Brown
-                    </span>
-                  </div>
-                  <h2 class="h6 fw-bold mb-3">Mobile App Development</h2>
-                  <p class="text-secondary small mb-4">
-                    Dive into mobile app development. Learn to create iOS and
-                    Android apps, exploring industry-leading frameworks like
-                    React Native to build real apps fast.
-                  </p>
-                  <div class="mt-auto">
-                    <a
-                      href="#"
-                      class="btn btn-light border w-100 py-2 fw-semibold"
-                    >
-                      Get it Now
-                    </a>
+                    <button class="btn btn-light border w-100 py-2 fw-semibold"
+                      data-course-enroll="Web Design Fundamentals">Get it Now</button>
                   </div>
                 </div>
               </div>
             </div>
 
-            <!-- course 4 -->
-            <div class="col-12 col-md-6">
+            <!-- Course 2 -->
+            <div class="col-12 col-md-6" data-reveal data-reveal-delay="100">
               <div class="card h-100 border-0 shadow-sm rounded-4">
                 <div class="p-4 pb-0">
-                  <img
-                    src="assets/images/image/Sarah_T_img.png"
-                    alt="Graphic Design for Beginners"
-                    class="img-fluid rounded-3 border"
-                  />
+                  <picture>
+                    <source srcset="/assets/images/webp/Emily_J_img.webp" type="image/webp" />
+                    <img src="/assets/images/image/Emily_J_img.png" alt="UI/UX Design instructor Emily Johnson"
+                      class="img-fluid rounded-3 border" loading="lazy" />
+                  </picture>
                 </div>
-
                 <div class="card-body d-flex flex-column p-4">
-                  <div
-                    class="d-flex flex-column flex-lg-row justify-content-between align-items-start gap-3 mb-4"
-                  >
+                  <div class="d-flex flex-column flex-lg-row justify-content-between align-items-start gap-3 mb-3">
                     <div class="d-flex gap-2">
-                      <span
-                        class="badge bg-white text-secondary border fw-normal px-2 py-2"
-                      >
-                        4 Weeks
-                      </span>
-
-                      <span
-                        class="badge bg-white text-secondary border fw-normal px-2 py-2"
-                      >
-                        Beginner
-                      </span>
+                      <span class="badge bg-white text-secondary border fw-normal px-2 py-2">4 Weeks</span>
+                      <span class="badge bg-white text-secondary border fw-normal px-2 py-2">Intermediate</span>
                     </div>
-
-                    <span class="fw-semibold align-self-lg-end"
-                      >By Sarah Thompson
-                    </span>
+                    <span class="fw-semibold small align-self-lg-end text-muted text-nowrap">By Emily Johnson</span>
                   </div>
-                  <h2 class="h6 fw-bold mb-3">Graphic Design for Beginners</h2>
-                  <p class="text-secondary small mb-4">
-                    Discover the essentials of graphic design, learning
-                    typography, colour theory, layout design and image
-                    manipulation. Develop visually creating strategies for
-                    pictures digital media.
+                  <h3 class="h6 fw-bold mb-2">UI/UX Design</h3>
+                  <p class="text-muted small mb-4">
+                    Master the art of creating intuitive user interfaces and enhancing user experiences.
+                    Learn design principles, prototyping, and usability testing techniques.
                   </p>
                   <div class="mt-auto">
-                    <a
-                      href="#"
-                      class="btn btn-light border w-100 py-2 fw-semibold"
-                    >
-                      Get it Now
-                    </a>
+                    <button class="btn btn-light border w-100 py-2 fw-semibold"
+                      data-course-enroll="UI/UX Design">Get it Now</button>
                   </div>
                 </div>
               </div>
             </div>
 
-            <!-- course 5 -->
-            <div class="col-12 col-md-6">
+            <!-- Course 3 -->
+            <div class="col-12 col-md-6" data-reveal data-reveal-delay="0">
               <div class="card h-100 border-0 shadow-sm rounded-4">
                 <div class="p-4 pb-0">
-                  <img
-                    src="assets/images/image/Michael_A_img.png"
-                    alt="Web Design Fundamentals"
-                    class="img-fluid rounded-3 border"
-                  />
+                  <picture>
+                    <source srcset="/assets/images/webp/David_B_img.webp" type="image/webp" />
+                    <img src="/assets/images/image/David_B_img.png" alt="Mobile App Development instructor David Brown"
+                      class="img-fluid rounded-3 border" loading="lazy" />
+                  </picture>
                 </div>
-
                 <div class="card-body d-flex flex-column p-4">
-                  <div
-                    class="d-flex flex-column flex-lg-row justify-content-between align-items-start gap-3 mb-4"
-                  >
+                  <div class="d-flex flex-column flex-lg-row justify-content-between align-items-start gap-3 mb-3">
                     <div class="d-flex gap-2">
-                      <span
-                        class="badge bg-white text-secondary border fw-normal px-2 py-2"
-                      >
-                        10 Weeks
-                      </span>
-
-                      <span
-                        class="badge bg-white text-secondary border fw-normal px-2 py-2"
-                      >
-                        Intermediate
-                      </span>
+                      <span class="badge bg-white text-secondary border fw-normal px-2 py-2">6 Weeks</span>
+                      <span class="badge bg-white text-secondary border fw-normal px-2 py-2">Intermediate</span>
                     </div>
-
-                    <span class="fw-semibold align-self-lg-end"
-                      >By Michael Adams
-                    </span>
+                    <span class="fw-semibold small align-self-lg-end text-muted text-nowrap">By David Brown</span>
                   </div>
-                  <h2 class="h6 fw-bold mb-3">Front-End Web Development</h2>
-                  <p class="text-secondary small mb-4">
-                    Become proficient in front-end web development. Learn HTML,
-                    CSS, JavaScript, and popular frameworks like Bootstrap and
-                    React. Build interactive and responsive websites.
+                  <h3 class="h6 fw-bold mb-2">Mobile App Development</h3>
+                  <p class="text-muted small mb-4">
+                    Dive into mobile app development. Learn to create iOS and Android apps using React Native
+                    to build real apps fast.
                   </p>
                   <div class="mt-auto">
-                    <a
-                      href="#"
-                      class="btn btn-light border w-100 py-2 fw-semibold"
-                    >
-                      Get it Now
-                    </a>
+                    <button class="btn btn-light border w-100 py-2 fw-semibold"
+                      data-course-enroll="Mobile App Development">Get it Now</button>
                   </div>
                 </div>
               </div>
             </div>
 
-            <!-- course 5 -->
-            <div class="col-12 col-md-6">
+            <!-- Course 4 -->
+            <div class="col-12 col-md-6" data-reveal data-reveal-delay="100">
               <div class="card h-100 border-0 shadow-sm rounded-4">
                 <div class="p-4 pb-0">
-                  <img
-                    src="assets/images/image/Jennifer_W_img.png"
-                    alt="Web Design Fundamentals"
-                    class="img-fluid rounded-3 border"
-                  />
+                  <picture>
+                    <source srcset="/assets/images/webp/Sarah_T_img.webp" type="image/webp" />
+                    <img src="/assets/images/image/Sarah_T_img.png" alt="Graphic Design instructor Sarah Thompson"
+                      class="img-fluid rounded-3 border" loading="lazy" />
+                  </picture>
                 </div>
-
                 <div class="card-body d-flex flex-column p-4">
-                  <div
-                    class="d-flex flex-column flex-lg-row justify-content-between align-items-start gap-3 mb-4"
-                  >
+                  <div class="d-flex flex-column flex-lg-row justify-content-between align-items-start gap-3 mb-3">
                     <div class="d-flex gap-2">
-                      <span
-                        class="badge bg-white text-secondary border fw-normal px-2 py-2"
-                      >
-                        4 Weeks
-                      </span>
-
-                      <span
-                        class="badge bg-white text-secondary border fw-normal px-2 py-2"
-                      >
-                        Advanced
-                      </span>
+                      <span class="badge bg-white text-secondary border fw-normal px-2 py-2">4 Weeks</span>
+                      <span class="badge bg-white text-secondary border fw-normal px-2 py-2">Beginner</span>
                     </div>
-
-                    <span class="fw-semibold align-self-lg-end"
-                      >By Jennifer Wilson</span
-                    >
+                    <span class="fw-semibold small align-self-lg-end text-muted">By Sarah Thompson</span>
                   </div>
-                  <h2 class="h6 fw-bold mb-3">Advanced JavaScript</h2>
-                  <p class="text-secondary small mb-4">
-                    Become proficient in front-end web development. Learn HTML,
-                    CSS, JavaScript, and popular frameworks like Bootstrap and
-                    React. Build interactive and responsive websites.
+                  <h3 class="h6 fw-bold mb-2">Graphic Design for Beginners</h3>
+                  <p class="text-muted small mb-4">
+                    Discover the essentials of graphic design — typography, colour theory, layout design
+                    and image manipulation for digital media.
                   </p>
                   <div class="mt-auto">
-                    <a
-                      href="#"
-                      class="btn btn-light border w-100 py-2 fw-semibold"
-                    >
-                      Get it Now
-                    </a>
+                    <button class="btn btn-light border w-100 py-2 fw-semibold"
+                      data-course-enroll="Graphic Design for Beginners">Get it Now</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Course 5 -->
+            <div class="col-12 col-md-6" data-reveal data-reveal-delay="0">
+              <div class="card h-100 border-0 shadow-sm rounded-4">
+                <div class="p-4 pb-0">
+                  <picture>
+                    <source srcset="/assets/images/webp/Michael_A_img.webp" type="image/webp" />
+                    <img src="/assets/images/image/Michael_A_img.png" alt="Front-End Development instructor Michael Adams"
+                      class="img-fluid rounded-3 border" loading="lazy" />
+                  </picture>
+                </div>
+                <div class="card-body d-flex flex-column p-4">
+                  <div class="d-flex flex-column flex-lg-row justify-content-between align-items-start gap-3 mb-3">
+                    <div class="d-flex gap-2">
+                      <span class="badge bg-white text-secondary border fw-normal px-2 py-2">10 Weeks</span>
+                      <span class="badge bg-white text-secondary border fw-normal px-2 py-2">Intermediate</span>
+                    </div>
+                    <span class="fw-semibold small align-self-lg-end text-muted">By Michael Adams</span>
+                  </div>
+                  <h3 class="h6 fw-bold mb-2">Front-End Web Development</h3>
+                  <p class="text-muted small mb-4">
+                    Become proficient in front-end development. Learn HTML, CSS, JavaScript and popular
+                    frameworks including Bootstrap and React.
+                  </p>
+                  <div class="mt-auto">
+                    <button class="btn btn-light border w-100 py-2 fw-semibold"
+                      data-course-enroll="Front-End Web Development">Get it Now</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Course 6 -->
+            <div class="col-12 col-md-6" data-reveal data-reveal-delay="100">
+              <div class="card h-100 border-0 shadow-sm rounded-4">
+                <div class="p-4 pb-0">
+                  <picture>
+                    <source srcset="/assets/images/webp/Jennifer_W_img.webp" type="image/webp" />
+                    <img src="/assets/images/image/Jennifer_W_img.png" alt="Advanced JavaScript instructor Jennifer Wilson"
+                      class="img-fluid rounded-3 border" loading="lazy" />
+                  </picture>
+                </div>
+                <div class="card-body d-flex flex-column p-4">
+                  <div class="d-flex flex-column flex-lg-row justify-content-between align-items-start gap-3 mb-3">
+                    <div class="d-flex gap-2">
+                      <span class="badge bg-white text-secondary border fw-normal px-2 py-2">4 Weeks</span>
+                      <span class="badge bg-white text-secondary border fw-normal px-2 py-2">Advanced</span>
+                    </div>
+                    <span class="fw-semibold small align-self-lg-end text-muted">By Jennifer Wilson</span>
+                  </div>
+                  <h3 class="h6 fw-bold mb-2">Advanced JavaScript</h3>
+                  <p class="text-muted small mb-4">
+                    Deep dive into modern JavaScript — closures, async/await, the event loop,
+                    design patterns and performance optimisation.
+                  </p>
+                  <div class="mt-auto">
+                    <button class="btn btn-light border w-100 py-2 fw-semibold"
+                      data-course-enroll="Advanced JavaScript">Get it Now</button>
                   </div>
                 </div>
               </div>
@@ -763,174 +488,124 @@
         </div>
       </section>
 
-      <!-- ===== TESTIMONIALS ===== -->
-      <section class="py-4">
-        <div class="container-fluid">
-          <div
-            class="d-flex justify-content-between align-items-start flex-wrap gap-3 mb-4"
-          >
+      <!-- ── TESTIMONIALS ─────────────────────────────────────── -->
+      <section class="py-5" id="testimonials">
+        <div class="page-wrapper">
+          <div class="d-flex justify-content-between align-items-start flex-wrap gap-3 mb-4" data-reveal>
             <div>
-              <h2
-                class="fw-bold text-dark mb-1"
-                style="font-size: clamp(1.5rem, 3vw, 2rem)"
-              >
-                Our Testimonials
-              </h2>
-              <p
-                class="text-secondary small mb-0"
-                style="line-height: 1.6; max-width: 650px"
-              >
-                Lorem ipsum dolor sit amet consectetur. Tempus tincidunt
-                venenatis sit sit faucibus dui. Cras su dignissim lorem nibh
-                sit, nam eget habitasse in orci fringilla feugiat senectus it.
+              <h2 class="section-title">Our Testimonials</h2>
+              <p class="section-subtitle">
+                Don't take our word for it — hear directly from our learners.
               </p>
             </div>
-            <a href="#" class="btn btn-outline-secondary btn-sm align-self-end"
-              >View All</a
-            >
+            <a href="#" class="btn btn-outline-secondary btn-sm align-self-end">View All</a>
           </div>
+
           <div class="row g-4">
-            <!-- Testimonial 1 -->
-            <div class="col-12 col-md-6">
+            <div class="col-12 col-md-6" data-reveal data-reveal-delay="0">
               <div class="card h-100 border-0 shadow-sm rounded-4">
                 <div class="card-body p-4">
-                  <p class="text-secondary small mb-0">
-                    The web design course provided a solid foundation for me.
-                    The instructors were knowledgeable and supportive, and the
-                    interactive learning environment was engaging. I highly
-                    recommend it!
+                  <div class="mb-3" aria-hidden="true">
+                    <i class="bi bi-star-fill text-warning"></i><i class="bi bi-star-fill text-warning"></i>
+                    <i class="bi bi-star-fill text-warning"></i><i class="bi bi-star-fill text-warning"></i>
+                    <i class="bi bi-star-fill text-warning"></i>
+                  </div>
+                  <p class="text-muted small mb-0" style="line-height:1.75">
+                    The web design course provided a solid foundation for me. The instructors were knowledgeable
+                    and supportive, and the interactive environment was engaging. I highly recommend it!
                   </p>
                 </div>
-
-                <div
-                  class="card-footer bg-white border-top d-flex justify-content-between align-items-center p-4"
-                >
-                  <div class="d-flex align-items-center gap-1">
-                    <img
-                      src="assets/images/image/Sarah_L_T.png"
-                      alt="Sarah L"
-                      class="img-fluid rounded-2"
-                      width="40"
-                      height="40"
-                      style="max-height: 40px; object-fit: cover"
-                    />
-                    <span class="fw-semibold text-nowrap small fs-md-2">
-                      Sarah L.
-                    </span>
+                <div class="card-footer bg-white border-top d-flex justify-content-between align-items-center p-4">
+                  <div class="d-flex align-items-center gap-2">
+                    <picture>
+                      <source srcset="/assets/images/webp/Sarah_L_T.webp" type="image/webp" />
+                      <img src="/assets/images/image/Sarah_L_T.png" alt="Sarah L." class="rounded-2"
+                        width="40" height="40" style="object-fit:cover" loading="lazy" />
+                    </picture>
+                    <span class="fw-semibold small">Sarah L.</span>
                   </div>
-                  <a href="#" class="btn btn-light border p-2 fs-7 fs-md-2">
-                    Read Full Story
-                  </a>
+                  <a href="#" class="btn btn-light border px-3 py-2 small fw-medium">Read Full Story</a>
                 </div>
               </div>
             </div>
 
-            <!-- Testimonial 2 -->
-            <div class="col-12 col-md-6">
+            <div class="col-12 col-md-6" data-reveal data-reveal-delay="100">
               <div class="card h-100 border-0 shadow-sm rounded-4">
                 <div class="card-body p-4">
-                  <p class="text-secondary small mb-0">
-                    The UI/UX design course exceeded my expectations. Its
-                    instructor was an absolute expert and such hard skill
-                    assessments helped me enhance my design skills. I never seen
-                    one this good.
+                  <div class="mb-3" aria-hidden="true">
+                    <i class="bi bi-star-fill text-warning"></i><i class="bi bi-star-fill text-warning"></i>
+                    <i class="bi bi-star-fill text-warning"></i><i class="bi bi-star-fill text-warning"></i>
+                    <i class="bi bi-star-fill text-warning"></i>
+                  </div>
+                  <p class="text-muted small mb-0" style="line-height:1.75">
+                    The UI/UX design course exceeded my expectations. Its instructor was an absolute expert
+                    and the hard skill assessments helped me level up my design game. Never seen one this good.
                   </p>
                 </div>
-
-                <div
-                  class="card-footer bg-white border-top d-flex justify-content-between align-items-center p-4"
-                >
-                  <div class="d-flex align-items-center gap-1">
-                    <img
-                      src="assets/images/image/Jason_M_T.png"
-                      alt="Jason M."
-                      class="img-fluid rounded-2"
-                      width="40"
-                      height="40"
-                      style="max-height: 40px; object-fit: cover"
-                    />
-
-                    <span class="fw-semibold text-nowrap small fs-md-2">
-                      Jason M.
-                    </span>
+                <div class="card-footer bg-white border-top d-flex justify-content-between align-items-center p-4">
+                  <div class="d-flex align-items-center gap-2">
+                    <picture>
+                      <source srcset="/assets/images/webp/Jason_M_T.webp" type="image/webp" />
+                      <img src="/assets/images/image/Jason_M_T.png" alt="Jason M." class="rounded-2"
+                        width="40" height="40" style="object-fit:cover" loading="lazy" />
+                    </picture>
+                    <span class="fw-semibold small">Jason M.</span>
                   </div>
-
-                  <a href="#" class="btn btn-light border p-2 fs-7 fs-md-2">
-                    Read Full Story
-                  </a>
+                  <a href="#" class="btn btn-light border px-3 py-2 small fw-medium">Read Full Story</a>
                 </div>
               </div>
             </div>
 
-            <!-- Testimonial 3 -->
-            <div class="col-12 col-md-6">
+            <div class="col-12 col-md-6" data-reveal data-reveal-delay="0">
               <div class="card h-100 border-0 shadow-sm rounded-4">
                 <div class="card-body p-4">
-                  <p class="text-secondary small mb-0">
-                    The mobile app development course was fantastic. The
-                    step-by-step instructions were so easy to follow, giving me
-                    the concepts easily. I love making apps now thank to this
-                    course.
+                  <div class="mb-3" aria-hidden="true">
+                    <i class="bi bi-star-fill text-warning"></i><i class="bi bi-star-fill text-warning"></i>
+                    <i class="bi bi-star-fill text-warning"></i><i class="bi bi-star-fill text-warning"></i>
+                    <i class="bi bi-star-fill text-warning"></i>
+                  </div>
+                  <p class="text-muted small mb-0" style="line-height:1.75">
+                    The mobile app development course was fantastic. The step-by-step instructions were
+                    easy to follow and gave me the concepts quickly. I love making apps now thanks to this course.
                   </p>
                 </div>
-
-                <div
-                  class="card-footer bg-white border-top d-flex justify-content-between align-items-center p-4"
-                >
-                  <div class="d-flex align-items-center gap-1">
-                    <img
-                      src="assets/images/image/Emily_R_T.png"
-                      alt="Emily R."
-                      class="img-fluid rounded-2"
-                      width="40"
-                      height="40"
-                      style="max-height: 40px; object-fit: cover"
-                    />
-
-                    <span class="fw-semibold text-nowrap small fs-md-2">
-                      Emily R.
-                    </span>
+                <div class="card-footer bg-white border-top d-flex justify-content-between align-items-center p-4">
+                  <div class="d-flex align-items-center gap-2">
+                    <picture>
+                      <source srcset="/assets/images/webp/Emily_R_T.webp" type="image/webp" />
+                      <img src="/assets/images/image/Emily_R_T.png" alt="Emily R." class="rounded-2"
+                        width="40" height="40" style="object-fit:cover" loading="lazy" />
+                    </picture>
+                    <span class="fw-semibold small">Emily R.</span>
                   </div>
-
-                  <a href="#" class="btn btn-light fs-7 border p-2 fs-md-2">
-                    Read Full Story
-                  </a>
+                  <a href="#" class="btn btn-light border px-3 py-2 small fw-medium">Read Full Story</a>
                 </div>
               </div>
             </div>
 
-            <!-- Testimonial 4 -->
-            <div class="col-12 col-md-6">
+            <div class="col-12 col-md-6" data-reveal data-reveal-delay="100">
               <div class="card h-100 border-0 shadow-sm rounded-4">
                 <div class="card-body p-4">
-                  <p class="text-secondary small mb-0">
-                    The graphic design course was a delight, and I am now
-                    fine-tuned at the start of a beginner, and now fine-tuned at
-                    professionals. The instructor guidelines and feedback
-                    improved my design skills.
+                  <div class="mb-3" aria-hidden="true">
+                    <i class="bi bi-star-fill text-warning"></i><i class="bi bi-star-fill text-warning"></i>
+                    <i class="bi bi-star-fill text-warning"></i><i class="bi bi-star-fill text-warning"></i>
+                    <i class="bi bi-star-half text-warning"></i>
+                  </div>
+                  <p class="text-muted small mb-0" style="line-height:1.75">
+                    The graphic design course was a delight. I started as a complete beginner and finished
+                    with professional-level skills. The instructor feedback made all the difference.
                   </p>
                 </div>
-                <div
-                  class="card-footer bg-white border-top d-flex justify-content-between align-items-center p-4"
-                >
-                  <div class="d-flex align-items-center gap-1">
-                    <img
-                      src="assets/images/image/Michael_K_T.png"
-                      alt="Michael B."
-                      class="img-fluid rounded-2"
-                      width="40"
-                      height="40"
-                      style="max-height: 40px; object-fit: cover"
-                    />
-
-                    <span class="fw-semibold text-nowrap small fs-md-2">
-                      Michael B.
-                    </span>
+                <div class="card-footer bg-white border-top d-flex justify-content-between align-items-center p-4">
+                  <div class="d-flex align-items-center gap-2">
+                    <picture>
+                      <source srcset="/assets/images/webp/Michael_K_T.webp" type="image/webp" />
+                      <img src="/assets/images/image/Michael_K_T.png" alt="Michael B." class="rounded-2"
+                        width="40" height="40" style="object-fit:cover" loading="lazy" />
+                    </picture>
+                    <span class="fw-semibold small">Michael B.</span>
                   </div>
-
-                  <a href="#" class="btn btn-light border p-2 fs-7 fs-md-2">
-                    Read Full Story
-                  </a>
+                  <a href="#" class="btn btn-light border px-3 py-2 small fw-medium">Read Full Story</a>
                 </div>
               </div>
             </div>
@@ -938,368 +613,197 @@
         </div>
       </section>
 
-      <!-- ===== PRICING ===== -->
-      <section class="py-5">
-        <div class="container-fluid">
-          <!-- Header -->
-          <div
-            class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-start gap-4 mb-3"
-          >
+      <!-- ── PRICING ──────────────────────────────────────────── -->
+      <section class="py-5" id="pricing">
+        <div class="page-wrapper">
+          <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-start gap-4 mb-4" data-reveal>
             <div>
-              <h2 class="fw-bold mb-2">Our Pricing</h2>
-              <p class="text-secondary mb-0" style="max-width: 650px">
-                Lorem ipsum dolor sit amet consectetur. Tempus tincidunt etiam
-                eget elit id imperdiet et. Cras eu sit dignissim lorem nibh et.
+              <h2 class="section-title">Our Pricing</h2>
+              <p class="section-subtitle">
+                Simple, transparent pricing. No hidden fees. Cancel anytime.
               </p>
             </div>
-            <!-- Toggle -->
-            <div
-              class="btn-group align-self-center bg-white p-2 rounded-3 shadow-sm"
-            >
-              <button class="btn bg-primary text-white px-3 rounded-2">
-                Monthly
-              </button>
-              <button class="btn px-3">Yearly</button>
+            <div class="pricing-toggle d-flex align-self-center bg-white p-2 rounded-3 shadow-sm gap-1">
+              <button class="btn px-4 py-2" data-pricing="monthly">Monthly</button>
+              <button class="btn px-4 py-2" data-pricing="yearly">Yearly</button>
             </div>
           </div>
 
-          <!-- Pricing Wrapper -->
-          <div class="bg-white rounded-4 p-3 py-4 p-sm-4 mt-3 g-2 shadow-sm">
+          <div class="bg-white rounded-4 p-4 p-sm-5 shadow-sm">
             <div class="row g-4">
+
               <!-- FREE PLAN -->
-              <div class="col-12 col-md-6">
-                <div class="card h-100 rounded-4">
-                  <div
-                    class="card-body d-flex flex-column px-3 py-4 px-md-4 bg-light border-0 rounded-4"
-                  >
-                    <div
-                      class="border rounded-3 text-center py-2 mb-4 fw-semibold"
-                      style="background-color: #fff9f0; border-color: #ffeacc"
-                    >
-                      Free Plan
+              <div class="col-12 col-md-6" data-reveal data-reveal-delay="0">
+                <div class="card h-100 rounded-4 border-0 bg-light">
+                  <div class="card-body d-flex flex-column p-4">
+                    <div class="border rounded-3 text-center py-2 mb-4 fw-semibold"
+                      style="background-color:#fff9f0;border-color:#ffeacc">Free Plan</div>
+                    <div class="text-center mb-4">
+                      <span class="display-3 fw-bold" data-price-monthly="$0" data-price-yearly="$0">$0</span>
+                      <span class="text-muted" data-price-period>/month</span>
                     </div>
-
-                    <div class="text-center mb-5">
-                      <span class="display-3 fw-bold">$0</span>
-                      <span class="text-secondary">/month</span>
-                    </div>
-
-                    <div class="card border rounded-4 flex-grow-1 pt-3">
-                      <div class="card-body">
-                        <h5 class="text-center fw-semibold mb-4">
-                          Available Features
-                        </h5>
-                        <div class="d-flex flex-column gap-3">
-                          <div
-                            class="d-flex border rounded-3 small p-2 p-md-3 align-items-center gap-2"
-                          >
-                            <img
-                              src="assets/images/icons/check icon.png"
-                              alt="✓"
-                              style="height: 20px; width: 20px"
-                            />
-                            Access to selected free courses.
-                          </div>
-                          <div
-                            class="d-flex border rounded-3 small p-2 p-md-3 align-items-center gap-2"
-                          >
-                            <img
-                              src="assets/images/icons/check icon.png"
-                              alt="✓"
-                              style="height: 20px; width: 20px"
-                            />
-                            Limited course materials and resources.
-                          </div>
-                          <div
-                            class="d-flex border rounded-3 small p-2 p-md-3 align-items-center gap-2"
-                          >
-                            <img
-                              src="assets/images/icons/check icon.png"
-                              alt="✓"
-                              style="height: 20px; width: 20px"
-                            />
-                            Basic community support.
-                          </div>
-                          <div
-                            class="d-flex border rounded-3 small p-2 p-md-3 align-items-center gap-2"
-                          >
-                            <img
-                              src="assets/images/icons/check icon.png"
-                              alt="✓"
-                              style="height: 20px; width: 20px"
-                            />
-                            No certification upon completion.
-                          </div>
-                          <div
-                            class="d-flex border rounded-3 small p-2 p-md-3 align-items-center gap-2"
-                          >
-                            <img
-                              src="assets/images/icons/check icon.png"
-                              alt="✓"
-                              style="height: 20px; width: 20px"
-                            />
-                            Ad-supported platform.
-                          </div>
-                          <div
-                            class="d-flex border rounded-3 small p-2 p-md-3 align-items-center gap-2 text-secondary"
-                          >
-                            <img
-                              src="assets/images/icons/x_icon.png"
-                              alt="✗"
-                              style="height: 20px; width: 20px"
-                            />
-                            Access to exclusive Pro Plan community forums.
-                          </div>
-                          <div
-                            class="d-flex border rounded-3 small p-2 p-md-3 align-items-center gap-2 text-secondary"
-                          >
-                            <img
-                              src="assets/images/icons/x_icon.png"
-                              alt="✗"
-                              style="height: 20px; width: 20px"
-                            />
-                            Early access to new courses and updates.
-                          </div>
+                    <!-- White inner card: features + button -->
+                    <div class="bg-white rounded-4 d-flex flex-column flex-grow-1 p-3 p-lg-4">
+                      <h6 class="text-center fw-semibold mb-3">Available Features</h6>
+                      <div class="d-flex flex-column gap-2 flex-grow-1">
+                        <div class="d-flex border rounded-3 small px-3 py-2 align-items-center gap-2">
+                          <i class="bi bi-check flex-shrink-0 fw-bold" style="color:var(--primary)"></i>
+                          Access to selected free courses.
+                        </div>
+                        <div class="d-flex border rounded-3 small px-3 py-2 align-items-center gap-2">
+                          <i class="bi bi-check flex-shrink-0 fw-bold" style="color:var(--primary)"></i>
+                          Limited course materials and resources.
+                        </div>
+                        <div class="d-flex border rounded-3 small px-3 py-2 align-items-center gap-2">
+                          <i class="bi bi-check flex-shrink-0 fw-bold" style="color:var(--primary)"></i>
+                          Basic community support.
+                        </div>
+                        <div class="d-flex border rounded-3 small px-3 py-2 align-items-center gap-2">
+                          <i class="bi bi-check flex-shrink-0 fw-bold" style="color:var(--primary)"></i>
+                          No certification upon completion.
+                        </div>
+                        <div class="d-flex border rounded-3 small px-3 py-2 align-items-center gap-2">
+                          <i class="bi bi-check flex-shrink-0 fw-bold" style="color:var(--primary)"></i>
+                          Ad-supported platform.
+                        </div>
+                        <div class="d-flex border rounded-3 small px-3 py-2 align-items-center gap-2 text-muted">
+                          <i class="bi bi-x flex-shrink-0 fw-bold" style="color:#d1d5db"></i>
+                          Access to exclusive Pro community forums.
+                        </div>
+                        <div class="d-flex border rounded-3 small px-3 py-2 align-items-center gap-2 text-muted">
+                          <i class="bi bi-x flex-shrink-0 fw-bold" style="color:#d1d5db"></i>
+                          Early access to new courses and updates.
                         </div>
                       </div>
-                      <button
-                        class="btn bg-primary text-white w-100 py-3 fw-semibold mt-4"
-                      >
-                        Get Started
-                      </button>
+                      <button class="btn btn-primary w-100 py-3 fw-semibold mt-4"
+                        onclick="window.location.href='/assets/pages/signup.html'">Get Started</button>
                     </div>
                   </div>
                 </div>
               </div>
+
               <!-- PRO PLAN -->
-              <div class="col-12 col-md-6">
-                <div class="card h-100 rounded-4">
-                  <div
-                    class="card-body d-flex flex-column p-4 bg-light border-0 rounded-4"
-                  >
-                    <div
-                      class="border rounded-3 text-center py-2 mb-4 fw-semibold"
-                      style="background-color: #fff9f0"
-                    >
-                      Pro Plan
+              <!-- PRO PLAN -->
+              <div class="col-12 col-md-6" data-reveal data-reveal-delay="100">
+                <div class="card h-100 rounded-4 border-0 bg-light">
+                  <div class="card-body d-flex flex-column p-4">
+                    <div class="border rounded-3 text-center py-2 mb-4 fw-semibold"
+                      style="background-color:#fff9f0;border-color:#ffeacc">Pro Plan</div>
+                    <div class="text-center mb-4">
+                      <span class="display-3 fw-bold" data-price-monthly="$79" data-price-yearly="$699">$79</span>
+                      <span class="text-muted" data-price-period>/month</span>
                     </div>
-                    <div class="text-center mb-5">
-                      <span class="display-3 fw-bold">$79</span>
-                      <span class="text-secondary">/month</span>
-                    </div>
-                    <div class="card border rounded-4 flex-grow-1 pt-3">
-                      <div class="card-body">
-                        <h5 class="text-center fw-semibold mb-4">
-                          Available Features
-                        </h5>
-                        <div class="d-flex flex-column gap-3">
-                          <div
-                            class="d-flex border rounded-3 small p-2 p-md-3 align-items-center gap-2"
-                          >
-                            <img
-                              src="assets/images/icons/check icon.png"
-                              alt="✓"
-                              style="height: 20px; width: 20px"
-                            />
-                            Unlimited access to all courses.
-                          </div>
-                          <div
-                            class="d-flex border rounded-3 small p-2 p-md-3 align-items-center gap-2"
-                          >
-                            <img
-                              src="assets/images/icons/check icon.png"
-                              alt="✓"
-                              style="height: 20px; width: 20px"
-                            />
-                            Unlimited course materials and resources.
-                          </div>
-                          <div
-                            class="d-flex border rounded-3 small p-2 p-md-3 align-items-center gap-2"
-                          >
-                            <img
-                              src="assets/images/icons/check icon.png"
-                              alt="✓"
-                              style="height: 20px; width: 20px"
-                            />
-                            Priority support from instructors.
-                          </div>
-                          <div
-                            class="d-flex border rounded-3 small p-2 p-md-3 align-items-center gap-2"
-                          >
-                            <img
-                              src="assets/images/icons/check icon.png"
-                              alt="✓"
-                              style="height: 20px; width: 20px"
-                            />
-                            Course completion certificates.
-                          </div>
-                          <div
-                            class="d-flex border rounded-3 small p-2 p-md-3 align-items-center gap-2"
-                          >
-                            <img
-                              src="assets/images/icons/check icon.png"
-                              alt="✓"
-                              style="height: 20px; width: 20px"
-                            />
-                            Ad-free experience.
-                          </div>
-                          <div
-                            class="d-flex border rounded-3 small p-2 p-md-3 align-items-center gap-2"
-                          >
-                            <img
-                              src="assets/images/icons/check icon.png"
-                              alt="✓"
-                              style="height: 20px; width: 20px"
-                            />
-                            Access to exclusive Pro Plan community forums.
-                          </div>
-                          <div
-                            class="d-flex border rounded-3 small p-2 p-md-3 align-items-center gap-2"
-                          >
-                            <img
-                              src="assets/images/icons/check icon.png"
-                              alt="✓"
-                              style="height: 20px; width: 20px"
-                            />
-                            Early access to new courses and updates.
-                          </div>
+                    <!-- White inner card: features + button -->
+                    <div class="bg-white rounded-4 d-flex flex-column flex-grow-1 p-3 p-lg-4">
+                      <h6 class="text-center fw-semibold mb-3">Available Features</h6>
+                      <div class="d-flex flex-column gap-2 flex-grow-1">
+                        <div class="d-flex border rounded-3 small px-3 py-2 align-items-center gap-2">
+                          <i class="bi bi-check flex-shrink-0 fw-bold" style="color:var(--primary)"></i>
+                          Unlimited access to all courses.
+                        </div>
+                        <div class="d-flex border rounded-3 small px-3 py-2 align-items-center gap-2">
+                          <i class="bi bi-check flex-shrink-0 fw-bold" style="color:var(--primary)"></i>
+                          Unlimited course materials and resources.
+                        </div>
+                        <div class="d-flex border rounded-3 small px-3 py-2 align-items-center gap-2">
+                          <i class="bi bi-check flex-shrink-0 fw-bold" style="color:var(--primary)"></i>
+                          Priority support from instructors.
+                        </div>
+                        <div class="d-flex border rounded-3 small px-3 py-2 align-items-center gap-2">
+                          <i class="bi bi-check flex-shrink-0 fw-bold" style="color:var(--primary)"></i>
+                          Course completion certificates.
+                        </div>
+                        <div class="d-flex border rounded-3 small px-3 py-2 align-items-center gap-2">
+                          <i class="bi bi-check flex-shrink-0 fw-bold" style="color:var(--primary)"></i>
+                          Ad-free experience.
+                        </div>
+                        <div class="d-flex border rounded-3 small px-3 py-2 align-items-center gap-2">
+                          <i class="bi bi-check flex-shrink-0 fw-bold" style="color:var(--primary)"></i>
+                          Access to exclusive Pro community forums.
+                        </div>
+                        <div class="d-flex border rounded-3 small px-3 py-2 align-items-center gap-2">
+                          <i class="bi bi-check flex-shrink-0 fw-bold" style="color:var(--primary)"></i>
+                          Early access to new courses and updates.
                         </div>
                       </div>
-                      <button
-                        class="btn bg-primary text-white w-100 py-3 fw-semibold mt-4"
-                      >
-                        Get Started
-                      </button>
+                      <button class="btn btn-primary w-100 py-3 fw-semibold mt-4"
+                        onclick="window.location.href='/assets/pages/signup.html'">Get Started</button>
                     </div>
                   </div>
                 </div>
               </div>
+
             </div>
           </div>
         </div>
       </section>
 
-      <!-- ===== FAQ ===== -->
-      <section class="py-4">
-        <div
-          class="container-fluid bg-white d-flex flex-column flex-md-row gap-4 p-4 rounded-4"
-        >
-          <!-- Left col -->
-          <div
-            class="d-flex flex-column gap-3"
-            style="min-width: 280px; max-width: 320px"
-          >
-            <div>
-              <h2
-                class="fw-bold text-dark mb-1"
-                style="font-size: clamp(1.5rem, 4vw, 2rem)"
-              >
-                Frequently Asked Questions
-              </h2>
-              <p
-                class="text-secondary"
-                style="font-size: 0.75rem; margin-top: 0.5rem"
-              >
-                Still have questions? Contact our team via
-                support@skillbridge.com
-              </p>
+      <!-- ── FAQ ─────────────────────────────────────────────── -->
+      <section class="py-5" id="faq">
+        <div class="page-wrapper">
+          <div class="bg-white d-flex flex-column flex-md-row gap-4 p-4 p-md-5 rounded-4 shadow-sm" data-reveal>
+
+            <!-- Left col -->
+            <div class="d-flex flex-column gap-3 flex-shrink-0" style="min-width:260px;max-width:300px">
+              <div>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="text-muted small mt-2 mb-0">
+                  Still have questions? Reach us at
+                  <a href="mailto:support@skillbridge.com" class="text-dark fw-medium">support@skillbridge.com</a>
+                </p>
+              </div>
+              <a href="#" class="btn btn-outline-secondary align-self-start">See All FAQs</a>
             </div>
-            <button class="btn btn-outline-secondary align-self-start">
-              See All FAQs
-            </button>
-          </div>
 
-          <!-- Right col: FAQ items -->
-          <div class="flex-grow-1">
-            <details class="border-bottom pb-3 mb-3" open>
-              <summary
-                class="d-flex justify-content-between align-items-center fw-semibold text-dark py-2"
-                style="cursor: pointer; list-style: none"
-              >
-                Can I enroll in multiple courses at once?
-                <span
-                  class="d-flex align-items-center justify-content-center rounded-2 flex-shrink-0 faq-icon"
-                >
-                  <i class="bi bi-plus-lg icon-plus"></i>
-                  <i class="bi bi-x-lg icon-close"></i>
-                </span>
-              </summary>
-              <p class="text-secondary mt-3 mb-2">
-                Absolutely, you can enroll in multiple courses simultaneously
-                and access them at your convenience.
-              </p>
-              <a
-                href="#"
-                class="d-inline-flex align-items-center gap-2 text-dark fw-medium text-decoration-none border bg-light rounded-3 p-3 small"
-              >
-                Enrolment process for Different courses
-                <img
-                  src="assets/images/icons/forward-arrow-icon.png"
-                  alt="→"
-                  style="height: 35px"
-                />
-              </a>
-            </details>
+            <!-- Right col: FAQ items -->
+            <div class="flex-grow-1">
+              <details class="border-bottom pb-3 mb-3 faq-item" open>
+                <summary class="d-flex justify-content-between align-items-center fw-semibold text-dark py-2">
+                  Can I enroll in multiple courses at once?
+                  <span class="faq-icon"><i class="bi bi-plus-lg icon-plus"></i><i class="bi bi-x-lg icon-close"></i></span>
+                </summary>
+                <p class="text-muted mt-3 mb-2 small" style="line-height:1.7">
+                  Absolutely — you can enroll in multiple courses simultaneously and access them at your convenience.
+                </p>
+                <a href="#" class="d-inline-flex align-items-center gap-2 text-dark fw-medium text-decoration-none border bg-light rounded-3 px-3 py-2 small">
+                  Enrolment process for different courses
+                  <img src="/assets/images/webp/forward-arrow-icon.webp" alt="" aria-hidden="true" style="height:28px" loading="lazy" />
+                </a>
+              </details>
 
-            <details class="border-bottom pb-3 mb-3">
-              <summary
-                class="d-flex justify-content-between align-items-center fw-semibold text-dark py-2"
-                style="cursor: pointer; list-style: none"
-              >
-                What kind of support can I expect from Instructors?
-                <span
-                  class="d-flex align-items-center justify-content-center rounded-2 flex-shrink-0 faq-icon"
-                >
-                  <i class="bi bi-plus-lg icon-plus"></i>
-                  <i class="bi bi-x-lg icon-close"></i>
-                </span>
-              </summary>
-              <p class="text-secondary mt-3 mb-0">
-                Instructors provide timely feedback on assignments, answer
-                questions via the community forum, and host live Q&A sessions
-                each week for Pro Plan members.
-              </p>
-            </details>
+              <details class="border-bottom pb-3 mb-3 faq-item">
+                <summary class="d-flex justify-content-between align-items-center fw-semibold text-dark py-2">
+                  What kind of support can I expect from instructors?
+                  <span class="faq-icon"><i class="bi bi-plus-lg icon-plus"></i><i class="bi bi-x-lg icon-close"></i></span>
+                </summary>
+                <p class="text-muted mt-3 mb-0 small" style="line-height:1.7">
+                  Instructors provide timely feedback on assignments, answer questions via the community forum,
+                  and host live Q&amp;A sessions each week for Pro Plan members.
+                </p>
+              </details>
 
-            <details class="border-bottom pb-3 mb-3">
-              <summary
-                class="d-flex justify-content-between align-items-center fw-semibold text-dark py-2"
-                style="cursor: pointer; list-style: none"
-              >
-                Enrollment Process for Different Courses
-                <span
-                  class="d-flex align-items-center justify-content-center rounded-2 flex-shrink-0 faq-icon"
-                >
-                  <i class="bi bi-plus-lg icon-plus"></i>
-                  <i class="bi bi-x-lg icon-close"></i>
-                </span>
-              </summary>
-              <p class="text-secondary mt-3 mb-0">
-                Browse the course catalogue, click on any course, and hit
-                Enroll. Free plan users can access free courses immediately; Pro
-                plan users get instant access to everything.
-              </p>
-            </details>
+              <details class="border-bottom pb-3 mb-3 faq-item">
+                <summary class="d-flex justify-content-between align-items-center fw-semibold text-dark py-2">
+                  Enrollment process for different courses
+                  <span class="faq-icon"><i class="bi bi-plus-lg icon-plus"></i><i class="bi bi-x-lg icon-close"></i></span>
+                </summary>
+                <p class="text-muted mt-3 mb-0 small" style="line-height:1.7">
+                  Browse the course catalogue, click on any course, and hit Enroll. Free plan users can access
+                  free courses immediately; Pro plan users get instant access to everything.
+                </p>
+              </details>
 
-            <details class="border-bottom pb-3 mb-3">
-              <summary
-                class="d-flex justify-content-between align-items-center fw-semibold text-dark py-2"
-                style="cursor: pointer; list-style: none"
-              >
-                What kind of support can I expect from Instructors?
-                <span
-                  class="d-flex align-items-center justify-content-center rounded-2 flex-shrink-0 faq-icon"
-                >
-                  <i class="bi bi-plus-lg icon-plus"></i>
-                  <i class="bi bi-x-lg icon-close"></i>
-                </span>
-              </summary>
-              <p class="text-secondary mt-3 mb-0">
-                Beyond direct instructor support, you have access to a vibrant
-                community of fellow learners, peer review tools, and a dedicated
-                support team reachable by email.
-              </p>
-            </details>
+              <details class="pb-3 faq-item">
+                <summary class="d-flex justify-content-between align-items-center fw-semibold text-dark py-2">
+                  Is there a community beyond the courses?
+                  <span class="faq-icon"><i class="bi bi-plus-lg icon-plus"></i><i class="bi bi-x-lg icon-close"></i></span>
+                </summary>
+                <p class="text-muted mt-3 mb-0 small" style="line-height:1.7">
+                  Beyond direct instructor support, you have access to a vibrant community of fellow learners,
+                  peer review tools, and a dedicated support team reachable by email.
+                </p>
+              </details>
+            </div>
           </div>
         </div>
       </section>
@@ -1307,90 +811,82 @@
 
     <!-- ===== FOOTER ===== -->
     <footer class="bg-white border-top py-5">
-      <div class="container-fluid px-4 px-md-5">
+      <div class="page-wrapper">
         <div class="row g-4 mb-4">
           <!-- Brand + contact -->
-          <div class="col-12 col-md-5">
-            <img
-              src="assets/images/icons/Skillbridge_logo.png"
-              alt="Skillbridge"
-              class="logo-icon mb-4"
-            />
+          <div class="col-12 col-md-5" data-reveal>
+            <img src="/assets/images/webp/Skillbridge_logo.webp" alt="Skillbridge"
+              class="logo-icon mb-4" width="36" height="36" loading="lazy" />
             <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
               <li class="d-flex align-items-center gap-2 small text-dark">
-                <i class="fa-solid fa-envelope"></i> hello@skillbridge.com
+                <i class="fa-solid fa-envelope" style="color:var(--primary)"></i>
+                <a href="mailto:hello@skillbridge.com" class="text-dark text-decoration-none">hello@skillbridge.com</a>
               </li>
               <li class="d-flex align-items-center gap-2 small text-dark">
-                <i class="fa-solid fa-phone"></i> +91 91813 23 2309
+                <i class="fa-solid fa-phone" style="color:var(--primary)"></i> +91 91813 23 2309
               </li>
               <li class="d-flex align-items-center gap-2 small text-dark">
-                <i class="fa-solid fa-location-dot"></i> Somewhere in the World
+                <i class="fa-solid fa-location-dot" style="color:var(--primary)"></i> Somewhere in the World
               </li>
             </ul>
           </div>
 
           <!-- Home links -->
-          <div class="col-6 col-sm-4 col-md-2 d-flex flex-column gap-1">
+          <div class="col-6 col-sm-4 col-md-2 d-flex flex-column gap-2" data-reveal data-reveal-delay="50">
             <h5>Home</h5>
-            <a href="#" class="text-decoration-none text-secondary">Benefits</a>
-            <a href="#" class="text-decoration-none text-secondary"
-              >Our Courses</a
-            >
-            <a href="#" class="text-decoration-none text-secondary"
-              >Our Testimonials</a
-            >
-            <a href="#" class="text-decoration-none text-secondary"
-              >Our Pricing</a
-            >
-            <a href="#" class="text-decoration-none text-secondary">FAQs</a>
+            <a href="#benefits"     class="text-decoration-none text-muted small">Benefits</a>
+            <a href="#courses"      class="text-decoration-none text-muted small">Our Courses</a>
+            <a href="#testimonials" class="text-decoration-none text-muted small">Our Testimonials</a>
+            <a href="#pricing"      class="text-decoration-none text-muted small">Our Pricing</a>
+            <a href="#faq"          class="text-decoration-none text-muted small">FAQs</a>
           </div>
 
           <!-- About links -->
-          <div class="col-6 col-sm-4 col-md-2 d-flex flex-column gap-1">
+          <div class="col-6 col-sm-4 col-md-2 d-flex flex-column gap-2" data-reveal data-reveal-delay="100">
             <h5>About Us</h5>
-            <a href="#" class="text-decoration-none text-secondary">Company</a>
-            <a href="#" class="text-decoration-none text-secondary"
-              >Achievements</a
-            >
-            <a href="#" class="text-decoration-none text-secondary"
-              >Our Goals</a
-            >
+            <a href="#" class="text-decoration-none text-muted small">Company</a>
+            <a href="#" class="text-decoration-none text-muted small">Achievements</a>
+            <a href="#" class="text-decoration-none text-muted small">Our Goals</a>
           </div>
 
           <!-- Social -->
-          <div class="col-12 col-sm-4 col-md-3">
+          <div class="col-12 col-sm-4 col-md-3" data-reveal data-reveal-delay="150">
             <h5>Social Profiles</h5>
             <div class="d-flex gap-2 mt-1">
-              <a href="#"
-                ><img
-                  src="assets/images/icons/fb_icon.png"
-                  alt="Facebook"
-                  style="height: 35px; width: 35px"
-              /></a>
-              <a href="#"
-                ><img
-                  src="assets/images/icons/twitter_icon.png"
-                  alt="Twitter"
-                  style="height: 35px; width: 35px"
-              /></a>
-              <a href="#"
-                ><img
-                  src="assets/images/icons/linkedin.png"
-                  alt="LinkedIn"
-                  style="height: 35px; width: 35px"
-              /></a>
+              <a href="#" aria-label="Facebook"
+                class="d-flex align-items-center justify-content-center rounded-3 text-dark"
+                style="width:36px;height:36px;background:#f0f0f0;font-size:1.1rem;transition:background 220ms,color 220ms"
+                onmouseover="this.style.background='#ff9500';this.style.color='#fff'"
+                onmouseout="this.style.background='#f0f0f0';this.style.color='#111827'">
+                <i class="bi bi-facebook"></i>
+              </a>
+              <a href="#" aria-label="Twitter / X"
+                class="d-flex align-items-center justify-content-center rounded-3 text-dark"
+                style="width:36px;height:36px;background:#f0f0f0;font-size:1.1rem;transition:background 220ms,color 220ms"
+                onmouseover="this.style.background='#ff9500';this.style.color='#fff'"
+                onmouseout="this.style.background='#f0f0f0';this.style.color='#111827'">
+                <i class="bi bi-twitter-x"></i>
+              </a>
+              <a href="#" aria-label="LinkedIn"
+                class="d-flex align-items-center justify-content-center rounded-3 text-dark"
+                style="width:36px;height:36px;background:#f0f0f0;font-size:1.1rem;transition:background 220ms,color 220ms"
+                onmouseover="this.style.background='#ff9500';this.style.color='#fff'"
+                onmouseout="this.style.background='#f0f0f0';this.style.color='#111827'">
+                <i class="bi bi-linkedin"></i>
+              </a>
             </div>
           </div>
         </div>
 
-        <hr style="border-color: var(--border)" />
-        <p class="text-center text-secondary small py-2 mb-0">
-          © 2023 Skillbridge. All rights reserved.
-        </p>
+        <hr style="border-color:var(--border)" />
+        <p class="text-center text-muted small py-2 mb-0">© 2024 Skillbridge. All rights reserved.</p>
       </div>
     </footer>
 
-    <!-- Bootstrap JS -->
-    <script src="./assets/js/bs/js/bootstrap.min.js"></script>
+    <!-- Bootstrap JS bundle (includes Popper) -->
+    <script src="/assets/js/bs/js/bootstrap.bundle.min.js"></script>
+    <!-- Site JS -->
+    <script src="/assets/js/auth.js"></script>
+    <script src="/assets/js/main.js"></script>
   </body>
 </html>

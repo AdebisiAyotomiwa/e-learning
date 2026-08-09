@@ -1,28 +1,140 @@
+/* ============================================================
+   login.css — Skillbridge Login Page
+   Extends styles.css with auth-page-specific styles.
+   ============================================================ */
+
+/* ── 1. PAGE BASE ───────────────────────────────────────────── */
 body {
   font-family: "Be Vietnam Pro", sans-serif;
+  background: #f7f7f7;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Centered layout container — same as styles.css */
+.page-wrapper {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .page-wrapper {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .page-wrapper {
+    padding-left: 5rem;
+    padding-right: 5rem;
+  }
 }
 
 :root {
-  --bs-primary: #ff9500;
+  --primary:        #ff9500;
+  --primary-dark:   #e07800;
+  --primary-light:  #fff4e5;
+  --primary-rgb:    255, 149, 0;
+  --border:         #e8e8e8;
+  --text-dark:      #111827;
+  --radius-sm:      0.5rem;
+  --radius-md:      0.75rem;
+  --shadow-sm:      0 1px 3px rgba(0,0,0,.07);
+  --shadow-md:      0 4px 12px rgba(0,0,0,.08);
+  --transition:     220ms cubic-bezier(0.4, 0, 0.2, 1);
+  --bs-primary:     #ff9500;
   --bs-primary-rgb: 255, 149, 0;
 }
 
+/* ── 2. HEADER ──────────────────────────────────────────────── */
+.site-header {
+  position: relative;
+  z-index: 1030;
+  background: #fff;
+}
+
+.nav-bar {
+  position: relative;
+  z-index: 1030;
+  background: #fff;
+  transition: box-shadow var(--transition);
+}
+
+.nav-bar.nav-fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  box-shadow: 0 2px 16px rgba(0,0,0,.09);
+}
+
+.announce-bar {
+  background: var(--primary);
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+}
+
+.site-header nav a:not(.btn):not(.nav-link-active):hover,
+.nav-bar nav a:not(.btn):not(.nav-link-active):hover {
+  color: var(--primary) !important;
+  transition: color var(--transition);
+}
+
+/* Active nav link — only the current real page link, never hash anchors */
+nav a.nav-link-active {
+  color: var(--primary) !important;
+  font-weight: 600;
+}
+
+.btn-nav-login {
+  background-color: var(--primary);
+  color: #fff;
+  font-size: 0.8125rem;
+  padding: 0.375rem 0.875rem;
+  border-radius: var(--radius-sm);
+  border: none;
+  font-weight: 600;
+  transition: background-color var(--transition), box-shadow var(--transition);
+}
+
+.btn-nav-login:hover {
+  background-color: var(--primary-dark);
+  color: #fff;
+  box-shadow: 0 3px 10px rgba(var(--primary-rgb), 0.35);
+}
+
+/* ── 3. FORM INPUTS ─────────────────────────────────────────── */
+.form-control {
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
 .form-control:focus {
-  border-color: #ff9500;
-  box-shadow: 0 0 0 3px rgba(255, 149, 0, 0.2);
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(var(--primary-rgb), 0.18);
 }
 
-.form-check-input:checked {
-  background-color: #ff9500;
-  border-color: #ff9500;
+.form-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 0.35rem;
 }
 
+/* ── 4. PASSWORD WRAPPER ────────────────────────────────────── */
 .password-wrapper {
   position: relative;
 }
+
 .password-wrapper input {
-  padding-right: 44px;
+  padding-right: 48px;
 }
+
 .password-toggle {
   position: absolute;
   right: 12px;
@@ -33,23 +145,188 @@ body {
   cursor: pointer;
   padding: 0;
   line-height: 1;
+  color: #9ca3af;
+  transition: color var(--transition);
 }
 
-@media (max-width: 320px) {
-  .announce-bar {
-    font-size: 12px;
-  }
-  .t-name {
-    font-size: 12px;
-  }
+.password-toggle:hover {
+  color: var(--primary);
 }
 
+/* ── 5. CHECKBOX ────────────────────────────────────────────── */
+.form-check-input:checked {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
 
+.form-check-input:focus {
+  box-shadow: 0 0 0 3px rgba(var(--primary-rgb), 0.18);
+  border-color: var(--primary);
+}
+
+/* ── 6. BUTTONS ─────────────────────────────────────────────── */
+.btn {
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.875rem;
+  transition: background-color var(--transition), box-shadow var(--transition), transform var(--transition);
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+.btn-primary,
+.btn.bg-primary {
+  background-color: var(--primary) !important;
+  border-color: var(--primary) !important;
+  color: #fff !important;
+}
+
+.btn-primary:hover,
+.btn.bg-primary:hover {
+  background-color: var(--primary-dark) !important;
+  border-color: var(--primary-dark) !important;
+  box-shadow: 0 4px 14px rgba(var(--primary-rgb), 0.38);
+}
+
+.btn-outline-secondary:hover {
+  background-color: var(--primary-light);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+/* ── 7. AUTH CARD ───────────────────────────────────────────── */
+.auth-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  box-shadow: 0 8px 32px rgba(0,0,0,.07);
+}
+
+/* ── 8. OR DIVIDER ──────────────────────────────────────────── */
+.or-divider {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #9ca3af;
+  font-size: 0.8125rem;
+}
+
+.or-divider hr {
+  flex: 1;
+  margin: 0;
+  border-color: var(--border);
+}
+
+/* ── 9. GOOGLE BUTTON ───────────────────────────────────────── */
+.btn-google {
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--text-dark);
+  font-weight: 600;
+  font-size: 0.875rem;
+  transition: background-color var(--transition), box-shadow var(--transition);
+}
+
+.btn-google:hover {
+  background-color: #f9fafb;
+  box-shadow: var(--shadow-md);
+  border-color: #d1d5db;
+}
+
+/* ── 10. TESTIMONIAL CAROUSEL ───────────────────────────────── */
 .testimonial-carousel .carousel-item {
   display: flex;
   align-items: stretch;
 }
 
-.btn:active {
-  transform: scale(0.95);
+.carousel-arrow {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+  color: var(--text-dark);
+  transition: background-color var(--transition), border-color var(--transition), transform var(--transition);
+  cursor: pointer;
+}
+
+.carousel-arrow:hover {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* ── 11. TOASTS (shared from styles.css, redeclared for standalone page) ── */
+#toast-container {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  pointer-events: none;
+}
+
+.sb-toast {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  min-width: 280px;
+  max-width: 380px;
+  background: #fff;
+  border-radius: var(--radius-md);
+  box-shadow: 0 8px 24px rgba(0,0,0,.10);
+  padding: 0.75rem 1rem;
+  border-left: 4px solid var(--primary);
+  pointer-events: all;
+  opacity: 0;
+  transform: translateX(20px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  font-size: 0.875rem;
+}
+
+.sb-toast--visible   { opacity: 1; transform: translateX(0); }
+.sb-toast--success   { border-color: #38a169; }
+.sb-toast--error     { border-color: #e53e3e; }
+.sb-toast--info      { border-color: var(--primary); }
+.sb-toast__icon      { font-size: 1rem; font-weight: 700; flex-shrink: 0; width: 1.25rem; text-align: center; }
+.sb-toast--success .sb-toast__icon { color: #38a169; }
+.sb-toast--error   .sb-toast__icon { color: #e53e3e; }
+.sb-toast--info    .sb-toast__icon { color: var(--primary); }
+.sb-toast__msg       { flex: 1; line-height: 1.4; }
+.sb-toast__close     { background: none; border: none; color: #9ca3af; cursor: pointer; font-size: 1.1rem; padding: 0; }
+.sb-toast__close:hover { color: var(--text-dark); }
+
+/* ── 12. RESPONSIVE ─────────────────────────────────────────── */
+@media (max-width: 576px) {
+  .announce-bar { font-size: 0.75rem; }
+  #toast-container { right: 1rem; left: 1rem; }
+  .sb-toast { min-width: unset; max-width: 100%; }
+}
+
+@media (max-width: 360px) {
+  .announce-bar a,
+  .announce-bar {
+    font-size: 0.68rem !important;
+    letter-spacing: -0.01em;
+  }
+
+  .testimonial-carousel .fw-bold {
+    font-size: 0.72rem !important;
+    white-space: nowrap;
+  }
+
+  .testimonial-carousel .btn {
+    font-size: 0.68rem !important;
+    padding: 0.25rem 0.5rem !important;
+    white-space: nowrap;
+  }
 }

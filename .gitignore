@@ -6,3 +6,11 @@ Thumbs.db
 
 # macOS
 .DS_Store
+
+# Node — dev build tools only, not part of the published site
+node_modules/
+package.json
+package-lock.json
+
+# Build scripts
+compress.js

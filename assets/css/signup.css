@@ -1,73 +1,45 @@
+/* ============================================================
+   signup.css — Skillbridge Signup Page
+   Extends login.css with signup-specific styles
+   (password strength meter, confirm field, etc.)
+   ============================================================ */
 
-body {
-  font-family: "Be Vietnam Pro", sans-serif;
+/* Import all shared login styles */
+@import url('./login.css');
+
+/* ── PASSWORD STRENGTH METER ────────────────────────────────── */
+.strength-bar-track {
+  height: 5px;
+  background: #e5e7eb;
+  border-radius: 99px;
+  overflow: hidden;
+  margin-top: 0.5rem;
 }
 
-
-:root {
-  --bs-primary: #ff9500;
-  --bs-primary-rgb: 255, 149, 0;
+.strength-bar-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 99px;
+  background: #e0e0e0;
+  transition: width 0.35s ease, background-color 0.35s ease;
 }
 
-
-.form-control:focus {
-  border-color: #ff9500;
-  box-shadow: 0 0 0 3px rgba(255, 149, 0, 0.2);
+.strength-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-top: 0.25rem;
+  min-height: 1rem;
+  color: #9ca3af;
+  transition: color 0.35s ease;
 }
 
-/* Checkbox turns orange when checked */
-.form-check-input:checked {
-  background-color: #ff9500;
-  border-color: #ff9500;
+/* ── TERMS CHECKBOX ─────────────────────────────────────────── */
+.terms-label a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
 }
 
-/*
-  Password eye icon sits inside the input field.
-  Bootstrap has no utility for this specific layout,
-  so these 5 lines are necessary.
-*/
-.password-wrapper {
-  position: relative;
-}
-.password-wrapper input {
-  padding-right: 44px;
-}
-.password-toggle {
-  position: absolute;
-  right: 12px;
-  top: 50%;
-  transform: translateY(-50%);
-  background: none;
-  border: none;
-  cursor: pointer;
-  padding: 0;
-  line-height: 1;
-}
-
-/* Orange focus ring on inputs */
-.form-control:focus {
-  border-color: #ff9500;
-  box-shadow: 0 0 0 3px rgba(255, 149, 0, 0.2);
-}
-.form-check-input:checked {
-  background-color: #ff9500;
-  border-color: #ff9500;
-}
-
-@media (max-width: 320px) {
-  .announce-bar {
-    font-size: 12px;
-  }
-  .t-name {
-    font-size: 12px;
-  }
-}
-
-.testimonial-carousel .carousel-item {
-  display: flex;
-  align-items: stretch;
-}
-
-.btn:active {
-  transform: scale(0.95);
+.terms-label a:hover {
+  text-decoration: underline;
 }

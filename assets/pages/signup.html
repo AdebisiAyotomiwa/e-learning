@@ -3,656 +3,313 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Create Account | E-Learning Platform</title>
+    <meta name="description" content="Create your free Skillbridge account and start learning today." />
+    <title>Create Account | Skillbridge</title>
 
-    <link href="/assets/css/bs/css/bootstrap.min.css" rel="stylesheet" />
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <!-- Preconnect -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap 5 (local) -->
+    <link href="/assets/css/bs/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
 
     <!-- Font Awesome -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
-    <!-- css -->
-    <link rel="stylesheet" href="/assets/css/signup.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+    <!-- Page styles -->
+    <link href="/assets/css/signup.css" rel="stylesheet" />
   </head>
 
-  <!--
-    body classes:
-    bg-light    → light grey background
-    min-vh-100  → at least full viewport height
-    overflow-x-hidden → no horizontal scrollbar
-  -->
-  <body class="bg-light overflow-x-hidden min-vh-100">
-    <div class="sticky-top bg-white overflow-y-hidden">
-      <!-- ===================== ANNOUNCEMENT BAR ===================== -->
-      <div
-        class="bg-primary text-white text-center py-2 mx-3 mt-3 rounded-2 announce-bar sticky-top"
-      >
-        <a href="#" class="text-white text-decoration-none small fw-500">
+  <body class="min-vh-100">
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+      <div id="announceBar" class="bg-primary text-white text-center py-2 rounded-2 mx-3 mt-3 announce-bar">
+        <a href="/index.html#pricing" class="text-white text-decoration-none small fw-500">
           Free Courses 🌟 Sale Ends Soon, Get It Now &nbsp;→
         </a>
       </div>
 
-      <!-- ===================== HEADER ===================== -->
-      <header
-        class="bg-white border-bottom sticky-top shadow-sm px-3 px-lg-4 py-3"
-      >
-        <div
-          class="d-flex align-items-center justify-content-between gap-3 container-xl px-0"
-        >
-          <!-- LOGO -->
-          <a
-            href="/index.html"
-            class="d-flex align-items-center justify-content-center bg-primary text-white fw-bold fs-4 rounded-2 text-decoration-none flex-shrink-0"
-            style="width: 44px; height: 44px"
-            aria-label="Skillbridge home"
-          >
-            <img
-              src="/assets/images/icons/Skillbridge_logo.png"
-              alt="skillbridge-logo"
-              style="width: 100%"
-            />
+      <div class="nav-bar bg-white border-bottom px-3 px-lg-4 py-3">
+        <div class="d-flex align-items-center justify-content-between gap-3 container-xl px-0">
+          <!-- Logo -->
+          <a href="/index.html" class="d-flex align-items-center justify-content-center bg-primary text-white fw-bold fs-4 rounded-2 text-decoration-none flex-shrink-0"
+            style="width:44px;height:44px" aria-label="Skillbridge home">
+            <img src="/assets/images/icons/Skillbridge_logo.png" alt="Skillbridge" style="width:100%" width="44" height="44" />
           </a>
 
-          <!-- DESKTOP NAV LINKS — hidden on mobile, shown lg+ -->
-          <nav
-            class="d-none d-md-flex gap-4 align-items-center flex-grow-1"
-            aria-label="Main navigation"
-          >
-            <a href="/index.html" class="text-dark text-decoration-none small">Home</a>
-            <a href="#" class="text-dark text-decoration-none small">Courses</a>
-            <a href="#" class="text-dark text-decoration-none small"
-              >About Us</a
-            >
-            <a href="#" class="text-dark text-decoration-none small">Pricing</a>
-            <a href="#" class="text-dark text-decoration-none small">Contact</a>
+          <!-- Desktop nav -->
+          <nav class="d-none d-md-flex gap-4 align-items-center flex-grow-1" aria-label="Main navigation">
+            <a href="/index.html"         class="text-dark text-decoration-none small fw-medium">Home</a>
+            <a href="/index.html#courses" class="text-dark text-decoration-none small fw-medium">Courses</a>
+            <a href="#"                   class="text-dark text-decoration-none small fw-medium">About Us</a>
+            <a href="/index.html#pricing" class="text-dark text-decoration-none small fw-medium">Pricing</a>
+            <a href="/index.html#faq"     class="text-dark text-decoration-none small fw-medium">Contact</a>
           </nav>
 
-          <!-- RIGHT SIDE: Sign Up + Login + Hamburger -->
+          <!-- Right side -->
           <div class="d-flex align-items-center gap-2">
-            <!-- Sign Up — hidden on mobile, shown sm+ -->
-            <a
-              href="/assets/pages/signup.html"
-              class="d-sm-inline text-dark text-decoration-none small fw-medium px-2"
-            >
-              Sign Up
-            </a>
-
-            <!-- Orange Login button -->
-            <a
-              href="/assets/pages/login.html"
-              class="btn btn-sm fw-semibold text-white px-3 py-2"
-              style="background-color: var(--bs-primary)"
-            >
-              Login
-            </a>
-
-            <!-- Hamburger — mobile only, hidden lg+
-                    data-bs-toggle / data-bs-target wire it to the collapse below.
-                    No JS needed — Bootstrap handles it entirely. -->
-            <button
-              class="btn btn-link text-dark d-md-none p-1 fs-4 lh-1"
-              aria-label="Open menu"
-              data-bs-toggle="collapse"
-              data-bs-target="#mobileNav"
-              aria-controls="mobileNav"
-              aria-expanded="false"
-            >
+            <a href="/assets/pages/signup.html" data-nav="signup"
+              class="d-sm-inline text-dark text-decoration-none small fw-medium px-2">Sign Up</a>
+            <a href="/assets/pages/login.html" data-nav="login"
+              class="btn btn-sm btn-nav-login fw-semibold">Login</a>
+            <button class="btn btn-link text-dark d-md-none p-1 fs-4 lh-1"
+              aria-label="Open menu" data-bs-toggle="collapse"
+              data-bs-target="#mobileNav" aria-controls="mobileNav" aria-expanded="false">
               <i class="bi bi-list"></i>
             </button>
           </div>
         </div>
 
-        <!-- MOBILE NAV COLLAPSE — hidden on lg+, toggled by the hamburger above -->
+        <!-- Mobile nav -->
         <div class="collapse d-md-none" id="mobileNav">
-          <nav
-            class="d-flex flex-column gap-1 pt-3 pb-2 border-top mt-3"
-            aria-label="Mobile navigation"
-          >
-            <a
-              href="/index.html"
-              class="text-dark text-decoration-none py-2 px-1 rounded-2"
-              >Home</a
-            >
-            <a
-              href="#"
-              class="text-dark text-decoration-none py-2 px-1 rounded-2"
-              >Courses</a
-            >
-            <a
-              href="#"
-              class="text-dark text-decoration-none py-2 px-1 rounded-2"
-              >About Us</a
-            >
-            <a
-              href="#"
-              class="text-dark text-decoration-none py-2 px-1 rounded-2"
-              >Pricing</a
-            >
-            <a
-              href="#"
-              class="text-dark text-decoration-none py-2 px-1 rounded-2"
-              >Contact</a
-            >
+          <nav class="d-flex flex-column gap-1 pt-3 pb-2 border-top mt-3" aria-label="Mobile navigation">
+            <a href="/index.html"         class="text-dark text-decoration-none py-2 px-1 rounded-2 fw-medium">Home</a>
+            <a href="/index.html#courses" class="text-dark text-decoration-none py-2 px-1 rounded-2 fw-medium">Courses</a>
+            <a href="#"                   class="text-dark text-decoration-none py-2 px-1 rounded-2 fw-medium">About Us</a>
+            <a href="/index.html#pricing" class="text-dark text-decoration-none py-2 px-1 rounded-2 fw-medium">Pricing</a>
+            <a href="/index.html#faq"     class="text-dark text-decoration-none py-2 px-1 rounded-2 fw-medium">Contact</a>
           </nav>
         </div>
-      </header>
-    </div>
-    <!-- ===================== MAIN ===================== -->
-    <main class="py-4 px-3">
-      <div class="container-xl px-0">
-        <div class="row g-4 align-items-start align-items-md-center">
-          <!-- ============================================================
-               LEFT COLUMN — STUDENTS TESTIMONIALS
-               order-2 order-lg-1 → below form on mobile, left on desktop
-          ============================================================ -->
+      </div>
+    </header>
+
+    <!-- ===== MAIN ===== -->
+    <main class="py-5">
+      <div class="page-wrapper">
+        <div class="row g-4 align-items-center">
+
+          <!-- LEFT — Testimonials carousel -->
           <div class="col-12 col-md-5 order-2 order-md-1">
-            <!-- Section heading -->
-            <h2 class="fw-bold mb-3" style="color: #111827; font-size: 1.75rem">
-              Students Testimonials
-            </h2>
-
-            <!-- Description -->
-            <p class="text-secondary small mb-4" style="line-height: 1.7">
-              Lorem ipsum dolor sit amet consectetur. Tempus tincidunt etiam
-              eget elit id imperdiet et. Cras eu sit dignissim lorem nibh et. Ac
-              cum eget habitasse in velit fringilla feugiat senectus in.
-            </p>
-
-            <!--
-              ============================================================
-              BOOTSTRAP CAROUSEL
-              ============================================================
-              id="testimonialCarousel"
-                → a unique name so the prev/next buttons know which
-                  carousel to control
-
-              class="carousel slide"
-                → "carousel"  tells Bootstrap this is a carousel
-                → "slide"     adds the sliding animation between cards
-
-              data-bs-ride="false"
-                → don't auto-play; only move when user clicks an arrow
-
-              No indicators used — design shows only arrows below the card
-              ============================================================
-            -->
-            <div
-              id="testimonialCarousel"
-              class="carousel slide carousel-fade testimonial-carousel"
-              data-bs-ride="false"
-            >
-            
-              <div class="carousel-inner">
-                <!-- ── SLIDE 1 — Sarah K. ── -->
-                <div class="carousel-item active">
-                  <div
-                    class="border d-flex flex-column justify-content-center rounded-3 p-4 mb-2 bg-white"
-                  >
-                    <p
-                      class="text-secondary small mb-4"
-                      style="line-height: 1.75"
-                    >
-                      The web design course provided a solid foundation for me.
-                      The instructors were knowledgeable and supportive, and the
-                      interactive learning environment was engaging. I highly
-                      recommend it!
-                    </p>
-                    <div class="d-flex align-items-center flex-grow-1 gap-3">
-                      <div
-                        class="rounded-circle bg-light border d-flex align-items-center justify-content-center flex-shrink-0"
-                        style="width: 48px; height: 48px; overflow: hidden"
-                        aria-label="Sarah K. photo"
-                      >
-                        <img
-                          src="/assets/images/image/Sarah_L_T.png"
-                          alt="Sarah K."
-                          class="img-fluid rounded-circle"
-                        />
-                      </div>
-
-                      <span
-                        class="fw-bold small t-name align-self-center text-nowrap"
-                        style="color: #111827"
-                        >Sarah K.</span
-                      >
-                      <button
-                        class="btn btn-outline-none btn-sm ms-auto p-2 small bg-light"
-                      >
-                        Read Full Story
-                      </button>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- ── SLIDE 2 — Jason M. ── -->
-                <div class="carousel-item">
-                  <div
-                    class="border d-flex flex-column justify-content-center rounded-3 p-4 mb-2 bg-white"
-                  >
-                    <p
-                      class="text-secondary small mb-4"
-                      style="line-height: 1.75"
-                    >
-                      The UI/UX design course exceeded my expectations. Its
-                      instructor was an absolute expert and such hard skill
-                      assessments helped me enhance my design skills. I never
-                      seen one this good.
-                    </p>
-                    <div class="d-flex align-items-center flex-grow-1 gap-3">
-                      <div
-                        class="rounded-circle bg-light border d-flex align-items-center justify-content-center flex-shrink-0"
-                        style="width: 48px; height: 48px; overflow: hidden"
-                        aria-label="Jason M. photo"
-                      >
-                        <img
-                          src="/assets/images/image/Jason_M_T.png"
-                          alt="Jason M."
-                          class="img-fluid rounded-circle"
-                        />
-                      </div>
-                      <span
-                        class="fw-bold small t-name align-self-center text-nowrap"
-                        style="color: #111827"
-                        >Jason M.</span
-                      >
-                      <button
-                        class="btn btn-outline-none btn-sm ms-auto p-2 small bg-light"
-                      >
-                        Read Full Story
-                      </button>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- ── SLIDE 3 — Emily R. ── -->
-                <div class="carousel-item">
-                  <div
-                    class="border d-flex flex-column justify-content-center rounded-3 p-4 mb-2 bg-white"
-                  >
-                    <p
-                      class="text-secondary small mb-4"
-                      style="line-height: 1.75"
-                    >
-                      The mobile app development course was fantastic. The
-                      step-by-step instructions were so easy to follow, giving
-                      me the concepts easily. I love making apps now thanks to
-                      this course.
-                    </p>
-                    <div class="d-flex align-items-center flex-grow-1 gap-3">
-                      <div
-                        class="rounded-circle bg-light border d-flex align-items-center justify-content-center flex-shrink-0"
-                        style="width: 48px; height: 48px; overflow: hidden"
-                        aria-label="Emily R. photo"
-                      >
-                        <img
-                          src="/assets/images/image/Emily_R_T.png"
-                          alt="Emily R."
-                          class="img-fluid rounded-circle"
-                        />
-                      </div>
-                      <span
-                        class="fw-bold small t-name align-self-center text-nowrap"
-                        style="color: #111827"
-                        >Emily R.</span
-                      >
-                      <button
-                        class="btn btn-outline-none btn-sm ms-auto p-2 small bg-light"
-                      >
-                        Read Full Story
-                      </button>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- ── SLIDE 4 — Michael B. ── -->
-                <div class="carousel-item">
-                  <div
-                    class="border d-flex flex-column justify-content-center rounded-3 p-4 mb-2 bg-white"
-                  >
-                    <p
-                      class="text-secondary small mb-4"
-                      style="line-height: 1.75"
-                    >
-                      The graphic design course was a delight, and I am now
-                      fine-tuned at the start of a beginner, and now fine-tuned
-                      at professionals. The instructor guidelines and feedback
-                      improved my design skills, well was me so can see the dev.
-                    </p>
-                    <div class="d-flex align-items-center flex-grow-1 gap-3">
-                      <div
-                        class="rounded-circle bg-light border d-flex align-items-center justify-content-center flex-shrink-0"
-                        style="width: 48px; height: 48px; overflow: hidden"
-                        aria-label="Michael B. photo"
-                      >
-                        <img
-                          src="/assets/images/image/Michael_K_T.png"
-                          alt="Michael B."
-                          class="img-fluid rounded-circle"
-                        />
-                      </div>
-                      <span
-                        class="fw-bold small t-name align-self-center text-nowrap"
-                        style="color: #111827"
-                        >Michael B.</span
-                      >
-                      <button
-                        class="btn btn-outline-none btn-sm ms-auto p-2 small bg-light"
-                      >
-                        Read Full Story
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <!-- / .carousel-inner -->
+            <div class="mb-4">
+              <h2 class="fw-bold mb-2" style="font-size:1.75rem;color:var(--text-dark)">
+                Students Testimonials
+              </h2>
+              <p class="text-muted small" style="line-height:1.7;max-width:380px">
+                Join thousands of learners who have transformed their careers with Skillbridge.
+              </p>
             </div>
-            <!-- / #testimonialCarousel -->
 
-            <!--
-              PREV / NEXT BUTTONS 
-            -->
-            <div
-              class="d-flex gap-3 align-items-center justify-content-center justify-content-lg-end"
-            >
-              <button
-                class="btn bg-white shadow-sm border border-secondary-subtle text-dark d-flex align-items-center justify-content-center"
-                style="width: 44px; height: 44px"
-                data-bs-target="#testimonialCarousel"
-                data-bs-slide="prev"
-                aria-label="Previous testimonial"
-              >
+            <div id="testimonialCarousel" class="carousel slide carousel-fade testimonial-carousel" data-bs-ride="carousel" data-bs-interval="5000">
+              <div class="carousel-inner">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                  <div class="border rounded-3 p-4 bg-white">
+                    <div class="mb-3" aria-hidden="true">
+                      <i class="bi bi-star-fill text-warning"></i><i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i><i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                    </div>
+                    <p class="text-muted small mb-4" style="line-height:1.75">
+                      The web design course provided a solid foundation for me. The instructors were
+                      knowledgeable and supportive, and the interactive learning environment was engaging.
+                      I highly recommend it!
+                    </p>
+                    <div class="d-flex align-items-center gap-3">
+                      <picture>
+                        <source srcset="/assets/images/webp/Sarah_L_T.webp" type="image/webp" />
+                        <img src="/assets/images/image/Sarah_L_T.png" alt="Sarah K."
+                          class="rounded-circle" width="44" height="44" style="object-fit:cover;border:2px solid var(--border)" />
+                      </picture>
+                      <span class="fw-bold small" style="color:var(--text-dark)">Sarah K.</span>
+                      <a href="#" class="btn btn-light border btn-sm ms-auto px-3 py-2 small fw-medium">Read Full Story</a>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                  <div class="border rounded-3 p-4 bg-white">
+                    <div class="mb-3" aria-hidden="true">
+                      <i class="bi bi-star-fill text-warning"></i><i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i><i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                    </div>
+                    <p class="text-muted small mb-4" style="line-height:1.75">
+                      The mobile app development course was fantastic. Step-by-step, easy to follow.
+                      I love making apps now, all thanks to this course!
+                    </p>
+                    <div class="d-flex align-items-center gap-3">
+                      <picture>
+                        <source srcset="/assets/images/webp/Emily_R_T.webp" type="image/webp" />
+                        <img src="/assets/images/image/Emily_R_T.png" alt="Emily R."
+                          class="rounded-circle" width="44" height="44" style="object-fit:cover;border:2px solid var(--border)" />
+                      </picture>
+                      <span class="fw-bold small" style="color:var(--text-dark)">Emily R.</span>
+                      <a href="#" class="btn btn-light border btn-sm ms-auto px-3 py-2 small fw-medium">Read Full Story</a>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-item">
+                  <div class="border rounded-3 p-4 bg-white">
+                    <div class="mb-3" aria-hidden="true">
+                      <i class="bi bi-star-fill text-warning"></i><i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i><i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                    </div>
+                    <p class="text-muted small mb-4" style="line-height:1.75">
+                      The graphic design course was a delight. I went from a complete beginner to
+                      professional-level skills. The instructor feedback made all the difference.
+                    </p>
+                    <div class="d-flex align-items-center gap-3">
+                      <picture>
+                        <source srcset="/assets/images/webp/Michael_K_T.webp" type="image/webp" />
+                        <img src="/assets/images/image/Michael_K_T.png" alt="Michael B."
+                          class="rounded-circle" width="44" height="44" style="object-fit:cover;border:2px solid var(--border)" />
+                      </picture>
+                      <span class="fw-bold small" style="color:var(--text-dark)">Michael B.</span>
+                      <a href="#" class="btn btn-light border btn-sm ms-auto px-3 py-2 small fw-medium">Read Full Story</a>
+                    </div>
+                  </div>
+                </div>
+
+              </div><!-- /.carousel-inner -->
+            </div>
+
+            <!-- Carousel controls -->
+            <div class="d-flex gap-3 align-items-center mt-3">
+              <button class="carousel-arrow" data-bs-target="#testimonialCarousel" data-bs-slide="prev"
+                aria-label="Previous testimonial">
                 <i class="bi bi-arrow-left fs-5"></i>
               </button>
-
-              <button
-                class="btn bg-white shadow-sm border border-secondary-subtle text-dark d-flex align-items-center justify-content-center"
-                style="width: 44px; height: 44px"
-                data-bs-target="#testimonialCarousel"
-                data-bs-slide="next"
-                aria-label="Next testimonial"
-              >
+              <button class="carousel-arrow" data-bs-target="#testimonialCarousel" data-bs-slide="next"
+                aria-label="Next testimonial">
                 <i class="bi bi-arrow-right fs-5"></i>
               </button>
             </div>
           </div>
-          <!-- / left column -->
+          <!-- /left col -->
 
-          <!-- ============================================================
-               RIGHT COLUMN — LOGIN CARD
-               order-1 order-lg-2 → first on mobile, right on desktop
-          ============================================================ -->
+          <!-- RIGHT — Signup card -->
           <div class="col-12 col-md-7 order-1 order-md-2">
-            <div class="bg-white border rounded-4 p-4 p-lg-5 shadow-sm">
-              <h1
-                class="text-center fw-bold mb-2"
-                style="font-size: 2rem; color: #111827"
-              >
-                Sign Up
+            <div class="auth-card p-4 p-lg-5">
+              <h1 class="text-center fw-bold mb-1" style="font-size:1.875rem;color:var(--text-dark)">
+                Create Your Account
               </h1>
-              <p class="text-center text-secondary small mb-4">
-                Create an account to unlock exclusive features.
+              <p class="text-center text-muted small mb-4">
+                Join thousands of learners. It's free to get started.
               </p>
 
-              <form novalidate>
+              <form id="signupForm" novalidate>
                 <!-- FULL NAME -->
                 <div class="mb-3">
-                  <label for="email" class="form-label fw-semibold small"
-                    >Full Name</label
-                  >
-                  <input
-                    type="text"
-                    id="f_name"
-                    class="form-control py-3"
-                    placeholder="Enter your Full Name"
-                    autocomplete="name"
-                    required
-                  />
+                  <label for="fullName" class="form-label">Full Name</label>
+                  <input type="text" id="fullName" class="form-control py-3"
+                    placeholder="Your full name" autocomplete="name" required />
                 </div>
 
                 <!-- EMAIL -->
                 <div class="mb-3">
-                  <label for="email" class="form-label fw-semibold small"
-                    >Email</label
-                  >
-                  <input
-                    type="email"
-                    id="email"
-                    class="form-control py-3"
-                    placeholder="Enter your Email"
-                    autocomplete="email"
-                    required
-                  />
+                  <label for="email" class="form-label">Email Address</label>
+                  <input type="email" id="email" class="form-control py-3"
+                    placeholder="you@example.com" autocomplete="email" required />
                 </div>
 
-                <!-- PASSWORD -->
-                <div class="mb-2">
-                  <label for="password" class="form-label fw-semibold small"
-                    >Password</label
-                  >
+                <!-- PASSWORD + STRENGTH -->
+                <div class="mb-3">
+                  <label for="password" class="form-label">Password</label>
                   <div class="password-wrapper">
-                    <input
-                      type="password"
-                      id="password"
-                      class="form-control py-3"
-                      placeholder="Enter your Password"
-                      autocomplete="current-password"
-                      required
-                    />
-                    <button
-                      type="button"
-                      class="password-toggle text-secondary"
-                      onclick="togglePassword()"
-                      aria-label="Show or hide password"
-                    >
-                      <i class="bi bi-eye fs-5" id="eye-icon"></i>
+                    <input type="password" id="password" class="form-control py-3"
+                      placeholder="Create a password (min. 8 characters)" autocomplete="new-password" required />
+                    <button type="button" class="password-toggle" aria-label="Show password">
+                      <i class="bi bi-eye fs-5"></i>
+                    </button>
+                  </div>
+                  <!-- Strength meter — driven by auth.js -->
+                  <div class="strength-bar-track mt-2">
+                    <div class="strength-bar-fill" id="passwordStrengthBar"></div>
+                  </div>
+                  <div class="strength-label" id="passwordStrengthLabel"></div>
+                </div>
+
+                <!-- CONFIRM PASSWORD -->
+                <div class="mb-3">
+                  <label for="confirmPassword" class="form-label">Confirm Password</label>
+                  <div class="password-wrapper">
+                    <input type="password" id="confirmPassword" class="form-control py-3"
+                      placeholder="Repeat your password" autocomplete="new-password" required />
+                    <button type="button" class="password-toggle" aria-label="Show password">
+                      <i class="bi bi-eye fs-5"></i>
                     </button>
                   </div>
                 </div>
 
                 <!-- TERMS -->
                 <div class="form-check my-3">
-                  <input class="form-check-input" type="checkbox" id="terms" />
-                  <label
-                    class="form-check-label text-secondary small"
-                    for="terms"
-                    >I agree with
-                    <span><a href="#" class="text-reset">Terms of Use</a></span>
-                    and
-                    <span
-                      ><a href="#" class="text-reset">Privacy Policy</a></span
-                    ></label
-                  >
+                  <input class="form-check-input" type="checkbox" id="terms" required />
+                  <label class="form-check-label text-muted small terms-label" for="terms">
+                    I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+                  </label>
                 </div>
 
                 <!-- SUBMIT -->
-                <button
-                  type="submit"
-                  class="btn w-100 py-3 fw-semibold text-white"
-                  style="background-color: var(--bs-primary)"
-                >
-                  Sign Up
+                <button type="submit" class="btn btn-primary w-100 py-3 fw-semibold">
+                  Create Account
                 </button>
               </form>
 
               <!-- OR divider -->
-              <div
-                class="d-flex align-items-center gap-3 my-4 text-secondary small"
-              >
-                <hr class="flex-grow-1 m-0" />
-                OR
-                <hr class="flex-grow-1 m-0" />
+              <div class="or-divider my-4">
+                <hr /><span class="px-1">OR</span><hr />
               </div>
 
-              <!-- GOOGLE LOGIN -->
-              <button
-                type="button"
-                class="btn btn-outline-secondary w-100 py-3 d-flex align-items-center justify-content-center gap-2 fw-semibold small"
-              >
-                <svg
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <path
-                    d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
-                    fill="#4285F4"
-                  />
-                  <path
-                    d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"
-                    fill="#34A853"
-                  />
-                  <path
-                    d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"
-                    fill="#FBBC05"
-                  />
-                  <path
-                    d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"
-                    fill="#EA4335"
-                  />
+              <!-- GOOGLE -->
+              <button type="button" class="btn btn-google w-100 py-3 d-flex align-items-center justify-content-center gap-2 fw-semibold"
+                data-google-auth>
+                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+                  <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+                  <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
+                  <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
                 </svg>
-                Sign Up with Google
+                Continue with Google
               </button>
 
-              <!-- SIGN UP PROMPT -->
-              <p class="text-center text-secondary small mt-4 mb-0">
+              <!-- LOGIN PROMPT -->
+              <p class="text-center text-muted small mt-4 mb-0">
                 Already have an account?
-                <a href="/assets/pages/login.html" class="text-dark fw-bold"
-                  >Login</a
-                >
+                <a href="/assets/pages/login.html" class="text-dark fw-bold text-decoration-none">Log in ↗</a>
               </p>
             </div>
           </div>
-          <!-- / right column -->
-        </div>
-        <!-- / row -->
+          <!-- /right col -->
+
+        </div><!-- /.row -->
       </div>
     </main>
 
-    <!-- ===================== FOOTER ===================== -->
-    <footer class="bg-white border-top mt-auto">
-      <div class="container-xl px-4 py-5">
-        <div class="row g-4">
-          <!-- BRAND + CONTACT -->
-          <div class="col-12 col-md-5">
-            <a
-              href="#"
-              class="d-inline-flex align-items-center justify-content-center bg-primary text-white fw-bold fs-4 rounded-2 text-decoration-none mb-3"
-              style="width: 44px; height: 44px"
-            >
-              <img
-                src="/assets/images/icons/Skillbridge_logo.png"
-                alt="skillbridge-logo"
-                style="width: 100%"
-              />
-            </a>
-            <ul
-              class="list-unstyled d-flex flex-column gap-2 small text-secondary mb-0"
-            >
-              <li class="d-flex align-items-center text-dark gap-2">
-                <i class="fa-solid fa-envelope"></i>
-                hello@skillbridge.com
-              </li>
-              <li class="d-flex align-items-center text-dark gap-2">
-                <i class="fa-solid fa-phone"></i>
-                +91 91813 23 2309
-              </li>
-              <li class="d-flex align-items-center text-dark gap-2">
-                <i class="fa-solid fa-location-dot"></i>
-                Somewhere in the World
-              </li>
-            </ul>
+    <!-- ===== FOOTER ===== -->
+    <footer class="bg-white border-top py-4 mt-4">
+      <div class="page-wrapper">
+        <div class="row g-3 align-items-center">
+          <div class="col-12 col-md-4 text-center text-md-start">
+            <a href="/index.html" class="text-muted small text-decoration-none">← Back to Home</a>
           </div>
-
-          <!-- HOME COLUMN -->
-          <div class="col-6 col-md-2">
-            <h4 class="fw-bold small mb-3" style="color: #111827">Home</h4>
-            <div class="d-flex flex-column gap-2">
-              <a href="#" class="text-secondary text-decoration-none small"
-                >Benefits</a
-              >
-              <a href="#" class="text-secondary text-decoration-none small"
-                >Our Courses</a
-              >
-              <a href="#" class="text-secondary text-decoration-none small"
-                >Our Testimonials</a
-              >
-              <a href="#" class="text-secondary text-decoration-none small"
-                >Our FAQ</a
-              >
-            </div>
+          <div class="col-12 col-md-4 text-center">
+            <p class="text-muted small mb-0">© 2024 Skillbridge. All rights reserved.</p>
           </div>
-
-          <!-- ABOUT US COLUMN -->
-          <div class="col-6 col-md-2">
-            <h4 class="fw-bold small mb-3" style="color: #111827">About Us</h4>
-            <div class="d-flex flex-column gap-2">
-              <a href="#" class="text-secondary text-decoration-none small"
-                >Company</a
-              >
-              <a href="#" class="text-secondary text-decoration-none small"
-                >Achievements</a
-              >
-              <a href="#" class="text-secondary text-decoration-none small"
-                >Our Goals</a
-              >
-            </div>
+          <div class="col-12 col-md-4 d-flex justify-content-center justify-content-md-end gap-3">
+            <a href="#" class="text-muted small text-decoration-none">Privacy Policy</a>
+            <a href="#" class="text-muted small text-decoration-none">Terms of Service</a>
           </div>
-
-          <!-- SOCIAL PROFILES -->
-          <div class="col-12 col-md-3">
-            <h4 class="fw-bold small mb-3" style="color: #111827">
-              Social Profiles
-            </h4>
-            <div class="d-flex gap-2">
-              <a
-                href="#"
-                class="d-flex align-items-center justify-content-center border rounded-2 bg-light text-secondary text-decoration-none"
-                style="width: 38px; height: 38px"
-                aria-label="Facebook"
-              >
-                <i class="bi bi-facebook"></i>
-              </a>
-              <a
-                href="#"
-                class="d-flex align-items-center justify-content-center border rounded-2 bg-light text-secondary text-decoration-none"
-                style="width: 38px; height: 38px"
-                aria-label="Twitter / X"
-              >
-                <i class="bi bi-twitter-x"></i>
-              </a>
-              <a
-                href="#"
-                class="d-flex align-items-center justify-content-center border rounded-2 bg-light text-secondary text-decoration-none"
-                style="width: 38px; height: 38px"
-                aria-label="LinkedIn"
-              >
-                <i class="bi bi-linkedin"></i>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- COPYRIGHT -->
-        <div class="border-top mt-4 pt-4 text-center text-secondary small">
-          © 2023 Skillbridge. All rights reserved.
         </div>
       </div>
     </footer>
 
-    <script src="/assets/js/bs/js/bootstrap.min.js"></script>
+    <!-- Bootstrap JS bundle -->
+    <script src="/assets/js/bs/js/bootstrap.bundle.min.js"></script>
+    <!-- Auth + main JS -->
+    <script src="/assets/js/auth.js"></script>
+    <script src="/assets/js/main.js"></script>
   </body>
 </html>
